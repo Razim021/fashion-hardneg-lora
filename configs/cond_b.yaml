@@ -1,0 +1,6 @@
+include: common.yaml
+condition: B
+output_dir: outputs/cond_b
+negatives:
+  random_frac: 1.0   # all negatives: random same-category
+  hard_frac: 0.0

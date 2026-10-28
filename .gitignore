@@ -1,0 +1,22 @@
+# data and artifacts
+data/*
+!data/README.md
+outputs/
+checkpoints/
+wandb/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/

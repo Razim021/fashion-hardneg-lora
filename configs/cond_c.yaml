@@ -1,0 +1,6 @@
+include: common.yaml
+condition: C
+output_dir: outputs/cond_c
+negatives:
+  random_frac: 0.5   # half of B's negatives replaced with reviewed hard negatives
+  hard_frac: 0.5

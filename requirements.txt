@@ -1,0 +1,15 @@
+# Pin exact versions once the pilot runs on the GPU box (pip freeze).
+torch
+transformers>=4.49
+peft
+accelerate
+bitsandbytes
+qwen-vl-utils
+open_clip_torch
+pillow
+numpy
+pandas
+scikit-learn
+pyyaml
+tqdm
+jupyter

@@ -1,0 +1,42 @@
+# Shared by conditions B and C. Do not override per-condition except negatives.
+model: Qwen/Qwen2.5-VL-3B-Instruct
+seeds: [0, 1, 2]
+
+prompt:
+  max_text_tokens: 128
+  answers: ["Yes", "No"]
+  mask_prompt_in_loss: true
+
+image:
+  max_visual_tokens: 256
+  max_pixels: 200704        # 256 * 28 * 28
+
+lora:
+  r: 16
+  alpha: 32                 # TBD: confirm in pilot
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+  freeze_vision_encoder: true
+  freeze_visual_merger: true
+
+train:
+  # placeholders: set after the two-image pilot measures memory/throughput
+  lr: 2.0e-4
+  epochs: 2
+  per_device_batch_size: 1
+  grad_accum_steps: 16
+  gradient_checkpointing: true
+  load_in_4bit: false       # set true if 24GB is not enough
+  bf16: true
+
+data:
+  n_train_queries: 1000
+  n_val_queries: 150
+  n_test_queries: 200
+  negatives_per_query: 1
+  clip_model: ViT-B-32
+  hard_neg_top_k: 20
+
+eval:
+  threshold_selection: val_macro_f1
+  bootstrap_samples: 1000

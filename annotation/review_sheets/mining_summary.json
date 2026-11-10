@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "model": "ViT-B-32",
+    "pretrained": "laion2b_s34b_b79k",
+    "top_k": 20,
+    "dup_thresh": 0.95,
+    "seed": 0,
+    "reviewers": [
+      "razim",
+      "zhiyuan",
+      "jifan"
+    ]
+  },
+  "splits": {
+    "val": {
+      "queries": 50,
+      "pool_images": 5161,
+      "rows": 1050,
+      "mean_sim_hard_top1": 0.7155,
+      "mean_sim_random": 0.3514,
+      "near_dups_dropped": 0
+    },
+    "test": {
+      "queries": 100,
+      "pool_images": 8601,
+      "rows": 2100,
+      "mean_sim_hard_top1": 0.7385,
+      "mean_sim_random": 0.3604,
+      "near_dups_dropped": 6
+    }
+  }
+}

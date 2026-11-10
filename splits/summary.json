@@ -1,0 +1,28 @@
+{
+  "category": "shirt",
+  "seed": 0,
+  "image_frac": [
+    0.6,
+    0.15,
+    0.25
+  ],
+  "usable_queries": 7594,
+  "dropped_crossing": 4245,
+  "splits": {
+    "train": {
+      "available_queries": 2733,
+      "sampled": 300,
+      "images": 20642
+    },
+    "val": {
+      "available_queries": 138,
+      "sampled": 50,
+      "images": 5161
+    },
+    "test": {
+      "available_queries": 478,
+      "sampled": 100,
+      "images": 8601
+    }
+  }
+}

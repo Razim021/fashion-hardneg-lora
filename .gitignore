@@ -20,3 +20,7 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+
+# external dataset repos cloned into the project root
+fashion-iq/
+fashion-iq-metadata/

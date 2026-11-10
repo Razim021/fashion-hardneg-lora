@@ -30,11 +30,14 @@ train:
   bf16: true
 
 data:
-  n_train_queries: 1000
-  n_val_queries: 150
-  n_test_queries: 200
+  n_train_queries: 300
+  n_val_queries: 50
+  n_test_queries: 100
   negatives_per_query: 1
   clip_model: ViT-B-32
+  clip_pretrained: laion2b_s34b_b79k
+  hard_neg_anchor: target   # similarity to the target image
+  near_dup_thresh: 0.95
   hard_neg_top_k: 20
 
 eval:

@@ -9,9 +9,9 @@ We keep the proposal's split into data preparation, training and evaluation, wit
 
 | Role | Owns | Midsemester report section |
 |---|---|---|
-| **Data lead** | FashionIQ download, identity-disjoint splits, CLIP top-20 mining, `build_examples.py`, review sheets, split manifests | Baseline Design (data source, preprocessing, split sizes, no leakage) |
-| **Training lead** | Getting the GPU, loading Qwen2.5-VL-3B, the two-image memory pilot, `train_lora.py`, configs, running B/C seeds | Next Steps (the B vs C experiment) + model settings |
-| **Eval lead** | `eval.py`: Yes/No likelihood scoring, picking the threshold on val, macro-F1 / hard-negative FPR / bootstrap CIs, plots, error analysis | Preliminary Results + Literature Review |
+| **Data lead: Razim** | FashionIQ download, identity-disjoint splits, CLIP top-20 mining, `build_examples.py`, review sheets, split manifests | Baseline Design (data source, preprocessing, split sizes, no leakage) |
+| **Training lead: Zhiyuan** | Lab GPU access, loading Qwen2.5-VL-3B, the two-image memory pilot, `train_lora.py`, configs, running B/C seeds | Next Steps (the B vs C experiment) + model settings |
+| **Eval lead: Jifan** | `eval.py`: Yes/No likelihood scoring, picking the threshold on val, macro-F1 / hard-negative FPR / bootstrap CIs, plots, error analysis | Preliminary Results + Literature Review |
 | **All three** | Review about ⅓ of negatives each and cross-check each other's uncertain cases (the rubric requires a second reviewer) | Clarity: one person does a final edit pass |
 
 Why this works: the eval lead's scoring code *is* baseline A, and B and C reuse it later. So training and eval can proceed in parallel instead of one waiting on the other.

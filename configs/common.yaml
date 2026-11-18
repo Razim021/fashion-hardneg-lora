@@ -1,5 +1,8 @@
 # Shared by conditions B and C. Do not override per-condition except negatives.
 model: Qwen/Qwen2.5-VL-3B-Instruct
+model_revision: 66285546d2b821cf421d4f5eb2576359d3770cd3
+processor_revision: 66285546d2b821cf421d4f5eb2576359d3770cd3
+processor_use_fast: true
 seeds: [0, 1, 2]
 
 prompt:
@@ -28,8 +31,20 @@ train:
   gradient_checkpointing: true
   load_in_4bit: false       # set true if 24GB is not enough
   bf16: true
+  optimizer: adamw_torch
+  lr_scheduler_type: linear
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  logging_steps: 1
+  save_steps: 100
 
 data:
+  split_images_dir: splits
+  images: data/fashioniq/images
+  train_b_manifest: examples/train_b.jsonl
+  train_c_manifest: examples/train_c.jsonl
+  val_manifest: examples/val.jsonl
+  test_manifest: examples/test.jsonl
   n_train_queries: 300
   n_val_queries: 50
   n_test_queries: 100
@@ -41,5 +56,7 @@ data:
   hard_neg_top_k: 20
 
 eval:
+  score_mode: raw             # Jifan's full-vocabulary P(Yes), shared by A/B/C
   threshold_selection: val_macro_f1
   bootstrap_samples: 1000
+

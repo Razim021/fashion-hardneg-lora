@@ -1,8 +1,9 @@
 # Pin exact versions once the pilot runs on the GPU box (pip freeze).
-torch
-transformers>=4.49
-peft
-accelerate
+torch>=2.5,<3
+torchvision>=0.20,<1
+transformers==4.57.6
+peft>=0.17.1,<0.19
+accelerate>=1.2,<2
 bitsandbytes
 qwen-vl-utils
 open_clip_torch
@@ -13,3 +14,4 @@ scikit-learn
 pyyaml
 tqdm
 jupyter
+

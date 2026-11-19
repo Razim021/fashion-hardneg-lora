@@ -27,6 +27,14 @@
       "mean_sim_hard_top1": 0.7385,
       "mean_sim_random": 0.3604,
       "near_dups_dropped": 6
+    },
+    "train": {
+      "queries": 300,
+      "pool_images": 20642,
+      "rows": 6300,
+      "mean_sim_hard_top1": 0.7711,
+      "mean_sim_random": 0.3637,
+      "near_dups_dropped": 14
     }
   }
 }

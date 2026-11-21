@@ -356,8 +356,8 @@ shirt.train.02225,hard,17,0.4699,B00206DGH6,B001V9LM3I,B0076CKQ1S,is black with 
 shirt.train.02225,hard,18,0.4698,B00206DGH6,B000GBQ5IO,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,,,razim,
 shirt.train.02225,hard,19,0.4697,B00206DGH6,B003C1AHQ6,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,,,razim,
 shirt.train.02225,hard,20,0.4688,B00206DGH6,B006C1TLCY,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,,,razim,
-shirt.train.02460,random,0,0.3364,B009R4F0UU,B005LC8TJQ,B009Q4BJ5Q,is grey with a smaller logo and is gray,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.02460,hard,1,0.6978,B009R4F0UU,B005FC6GL0,B009Q4BJ5Q,is grey with a smaller logo and is gray,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.02460,random,0,0.3364,B009R4F0UU,B005LC8TJQ,B009Q4BJ5Q,is grey with a smaller logo and is gray,KEEP,color,zhiyuan,"The candidate is olive green, not gray."
+shirt.train.02460,hard,1,0.6978,B009R4F0UU,B005FC6GL0,B009Q4BJ5Q,is grey with a smaller logo and is gray,KEEP,color,zhiyuan,"The candidate is orange, not gray."
 shirt.train.02460,hard,2,0.6663,B009R4F0UU,B009POB6YG,B009Q4BJ5Q,is grey with a smaller logo and is gray,,,zhiyuan,
 shirt.train.02460,hard,3,0.6104,B009R4F0UU,B0041H5T8Q,B009Q4BJ5Q,is grey with a smaller logo and is gray,,,zhiyuan,
 shirt.train.02460,hard,4,0.5961,B009R4F0UU,B000WB6WTU,B009Q4BJ5Q,is grey with a smaller logo and is gray,,,zhiyuan,
@@ -377,9 +377,9 @@ shirt.train.02460,hard,17,0.5524,B009R4F0UU,B0047PRDTA,B009Q4BJ5Q,is grey with a
 shirt.train.02460,hard,18,0.5493,B009R4F0UU,B00C1ERB0A,B009Q4BJ5Q,is grey with a smaller logo and is gray,,,zhiyuan,
 shirt.train.02460,hard,19,0.5357,B009R4F0UU,B0044UTVFW,B009Q4BJ5Q,is grey with a smaller logo and is gray,,,zhiyuan,
 shirt.train.02460,hard,20,0.5352,B009R4F0UU,B007F85HGM,B009Q4BJ5Q,is grey with a smaller logo and is gray,,,zhiyuan,
-shirt.train.02660,random,0,0.2086,B006BM8RC4,B005DBBN1Q,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.02660,hard,1,0.8603,B006BM8RC4,B007POKF86,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02660,hard,2,0.8506,B006BM8RC4,B00AREKT5K,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.02660,random,0,0.2086,B006BM8RC4,B005DBBN1Q,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,KEEP,shape/fit,zhiyuan,"The candidate is a graphic T-shirt, not a polo shirt."
+shirt.train.02660,hard,1,0.8603,B006BM8RC4,B007POKF86,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,DROP-valid,,zhiyuan,The light-colored polo has a simpler sparse stripe pattern and plausibly satisfies the request.
+shirt.train.02660,hard,2,0.8506,B006BM8RC4,B00AREKT5K,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,KEEP,color,zhiyuan,The candidate remains predominantly dark navy rather than becoming a lighter-colored polo.
 shirt.train.02660,hard,3,0.8429,B006BM8RC4,B00BEDU8T0,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,,,zhiyuan,
 shirt.train.02660,hard,4,0.8382,B006BM8RC4,B0086EKC8M,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,,,zhiyuan,
 shirt.train.02660,hard,5,0.8253,B006BM8RC4,B007ZOLQGG,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,,,zhiyuan,
@@ -398,20 +398,20 @@ shirt.train.02660,hard,17,0.7918,B006BM8RC4,B006ZQFAMQ,B007R1HKS0,is a simpler l
 shirt.train.02660,hard,18,0.7901,B006BM8RC4,B009XEUM9I,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,,,zhiyuan,
 shirt.train.02660,hard,19,0.7899,B006BM8RC4,B00BII9N4W,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,,,zhiyuan,
 shirt.train.02660,hard,20,0.789,B006BM8RC4,B00BHSKEG4,B007R1HKS0,is a simpler lighter colored polo shirt with less stripes and is lighter,,,zhiyuan,
-shirt.train.02826,random,0,0.3449,B00B8871LO,B006VHY2NW,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,1,0.7151,B00B8871LO,B00C3GV00S,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,2,0.6649,B00B8871LO,B008GNPWNI,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,3,0.6538,B00B8871LO,B0093NP1AE,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,4,0.6529,B00B8871LO,B007LO5O9U,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-ambiguous,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,5,0.6444,B00B8871LO,B00BMJ1BCO,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,6,0.6402,B00B8871LO,B001VJZX38,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,7,0.6341,B00B8871LO,B004TMM29W,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,8,0.6281,B00B8871LO,B009N3N070,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,9,0.6265,B00B8871LO,B003IRS13K,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,10,0.6261,B00B8871LO,B0030FI1XK,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-ambiguous,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,11,0.6173,B00B8871LO,B007C3KZ26,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,12,0.6153,B00B8871LO,B000YWNASI,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.02826,hard,13,0.614,B00B8871LO,B0074TV0Y0,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.02826,random,0,0.3449,B00B8871LO,B006VHY2NW,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,KEEP,color,zhiyuan,"The brown shirt has a multicolored green, yellow, red, and white graphic rather than a less colorful design."
+shirt.train.02826,hard,1,0.7151,B00B8871LO,B00C3GV00S,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The dark short-sleeve shirt has a small white print and plausibly satisfies both changes.
+shirt.train.02826,hard,2,0.6649,B00B8871LO,B008GNPWNI,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,"The black short-sleeve shirt has only white text, satisfying the requested sleeve and color changes."
+shirt.train.02826,hard,3,0.6538,B00B8871LO,B0093NP1AE,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The plain black short-sleeve shirt has sleeves and no colorful graphic.
+shirt.train.02826,hard,4,0.6529,B00B8871LO,B007LO5O9U,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The short-sleeved gray shirt has a smaller colored area than the sleeveless reference and plausibly satisfies the less-colorful request.
+shirt.train.02826,hard,5,0.6444,B00B8871LO,B00BMJ1BCO,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,"The short-sleeve black shirt has mostly white print with only a very small colored detail, so it plausibly satisfies the request."
+shirt.train.02826,hard,6,0.6402,B00B8871LO,B001VJZX38,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The dark short-sleeve shirt has only a small white text print.
+shirt.train.02826,hard,7,0.6341,B00B8871LO,B004TMM29W,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The short-sleeve black shirt has a small black-and-white text graphic.
+shirt.train.02826,hard,8,0.6281,B00B8871LO,B009N3N070,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The short-sleeve black shirt has a neutral white text-and-plant graphic.
+shirt.train.02826,hard,9,0.6265,B00B8871LO,B003IRS13K,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The gray short-sleeve shirt has only small black text.
+shirt.train.02826,hard,10,0.6261,B00B8871LO,B0030FI1XK,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The short-sleeved black shirt has a small yellow-and-white print and plausibly satisfies the sleeve and reduced-colorfulness edits.
+shirt.train.02826,hard,11,0.6173,B00B8871LO,B007C3KZ26,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The plain black shirt has sleeves and no colorful print.
+shirt.train.02826,hard,12,0.6153,B00B8871LO,B000YWNASI,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,DROP-valid,,zhiyuan,The plain black shirt has sleeves and no colorful print.
+shirt.train.02826,hard,13,0.614,B00B8871LO,B0074TV0Y0,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,KEEP,color,zhiyuan,"The vivid blue shirt with yellow lettering is more colorful than the predominantly black reference, not less colorful."
 shirt.train.02826,hard,14,0.6132,B00B8871LO,B0002NZ1S6,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,,,zhiyuan,
 shirt.train.02826,hard,15,0.6106,B00B8871LO,B0035E4MC0,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,,,zhiyuan,
 shirt.train.02826,hard,16,0.6106,B00B8871LO,B0009GB9NW,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,,,zhiyuan,
@@ -419,8 +419,8 @@ shirt.train.02826,hard,17,0.6101,B00B8871LO,B005FYL1UO,B00B29EHL6,hsa sleeves an
 shirt.train.02826,hard,18,0.6095,B00B8871LO,B00FJ0KI3K,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,,,zhiyuan,
 shirt.train.02826,hard,19,0.6088,B00B8871LO,B0039BN2SO,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,,,zhiyuan,
 shirt.train.02826,hard,20,0.6068,B00B8871LO,B00CBHWXCI,B00B29EHL6,hsa sleeves and Is less colorful with longer sleeves,,,zhiyuan,
-shirt.train.03533,random,0,0.375,B007Z55VU2,B008MCX78K,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,KEEP,graphic/text,zhiyuan,pre-label: Claude
-shirt.train.03533,hard,1,0.6149,B007Z55VU2,B00856U35I,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.03533,random,0,0.375,B007Z55VU2,B008MCX78K,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,KEEP,graphic/text,zhiyuan,"The candidate shows colorful cartoon cars and monsters, not the requested western imprint and dark figures."
+shirt.train.03533,hard,1,0.6149,B007Z55VU2,B00856U35I,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,KEEP,color,zhiyuan,"The candidate is a black shirt, not a white shirt."
 shirt.train.03533,hard,2,0.5786,B007Z55VU2,B009LEMYNC,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,,,zhiyuan,
 shirt.train.03533,hard,3,0.5666,B007Z55VU2,B0071MR88M,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,,,zhiyuan,
 shirt.train.03533,hard,4,0.5653,B007Z55VU2,B00CBSI2BS,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,,,zhiyuan,
@@ -440,8 +440,8 @@ shirt.train.03533,hard,17,0.5289,B007Z55VU2,B0061GM0MS,B00B5842SC,is white with 
 shirt.train.03533,hard,18,0.5288,B007Z55VU2,B007XT7OYG,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,,,zhiyuan,
 shirt.train.03533,hard,19,0.5274,B007Z55VU2,B009NW1ZSM,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,,,zhiyuan,
 shirt.train.03533,hard,20,0.5259,B007Z55VU2,B008GE8TUU,B00B5842SC,is white with black figures and a white crew neck tee with western imprint,,,zhiyuan,
-shirt.train.03840,random,0,0.3686,B0013KWRS4,B004OK7EOM,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,KEEP,sleeve/length,zhiyuan,pre-label: Claude
-shirt.train.03840,hard,1,0.7929,B0013KWRS4,B003DW7TQU,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,KEEP,sleeve/length,zhiyuan,pre-label: Claude
+shirt.train.03840,random,0,0.3686,B0013KWRS4,B004OK7EOM,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,KEEP,sleeve/length,zhiyuan,The candidate has short sleeves rather than the requested long sleeves.
+shirt.train.03840,hard,1,0.7929,B0013KWRS4,B003DW7TQU,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,KEEP,sleeve/length,zhiyuan,The red polo has short sleeves rather than the requested long sleeves.
 shirt.train.03840,hard,2,0.7855,B0013KWRS4,B00DDK2SWC,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,,,zhiyuan,
 shirt.train.03840,hard,3,0.7782,B0013KWRS4,B004W3WKWW,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,,,zhiyuan,
 shirt.train.03840,hard,4,0.7768,B0013KWRS4,B003QCEHD0,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,,,zhiyuan,
@@ -461,12 +461,12 @@ shirt.train.03840,hard,17,0.7385,B0013KWRS4,B008D22C1W,B00GIZLCHG,Has longer sle
 shirt.train.03840,hard,18,0.7358,B0013KWRS4,B00E8HQRDA,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,,,zhiyuan,
 shirt.train.03840,hard,19,0.7349,B0013KWRS4,B000H6HN7A,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,,,zhiyuan,
 shirt.train.03840,hard,20,0.7337,B0013KWRS4,B006R7OPYW,B00GIZLCHG,Has longer sleeves and has long sleeves and dark buttons,,,zhiyuan,
-shirt.train.04148,random,0,0.3181,B006OCU36O,B001O88SFG,B00C17GBEO,is white with a square design and is white colored with a different graphic,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.04148,hard,1,0.6408,B006OCU36O,B00CAHOA8E,B00C17GBEO,is white with a square design and is white colored with a different graphic,DROP-ambiguous,,zhiyuan,pre-label: Claude
-shirt.train.04148,hard,2,0.6223,B006OCU36O,B003XKNRE0,B00C17GBEO,is white with a square design and is white colored with a different graphic,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.04148,hard,3,0.6206,B006OCU36O,B006L192W4,B00C17GBEO,is white with a square design and is white colored with a different graphic,DROP-ambiguous,,zhiyuan,pre-label: Claude
-shirt.train.04148,hard,4,0.6182,B006OCU36O,B00884M6BQ,B00C17GBEO,is white with a square design and is white colored with a different graphic,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.04148,hard,5,0.6172,B006OCU36O,B00DQW4ZJG,B00C17GBEO,is white with a square design and is white colored with a different graphic,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.04148,random,0,0.3181,B006OCU36O,B001O88SFG,B00C17GBEO,is white with a square design and is white colored with a different graphic,KEEP,color,zhiyuan,The candidate is blue rather than white.
+shirt.train.04148,hard,1,0.6408,B006OCU36O,B00CAHOA8E,B00C17GBEO,is white with a square design and is white colored with a different graphic,KEEP,pattern,zhiyuan,The candidate has a small rounded O'Neill chest logo rather than a square design.
+shirt.train.04148,hard,2,0.6223,B006OCU36O,B003XKNRE0,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
+shirt.train.04148,hard,3,0.6206,B006OCU36O,B006L192W4,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
+shirt.train.04148,hard,4,0.6182,B006OCU36O,B00884M6BQ,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
+shirt.train.04148,hard,5,0.6172,B006OCU36O,B00DQW4ZJG,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
 shirt.train.04148,hard,6,0.6171,B006OCU36O,B00AK47GJO,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
 shirt.train.04148,hard,7,0.6154,B006OCU36O,B00C97NSNS,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
 shirt.train.04148,hard,8,0.6128,B006OCU36O,B007643RDK,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
@@ -483,9 +483,9 @@ shirt.train.04148,hard,18,0.5977,B006OCU36O,B007TXNW9M,B00C17GBEO,is white with 
 shirt.train.04148,hard,19,0.5975,B006OCU36O,B00805CWFS,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
 shirt.train.04148,hard,20,0.5956,B006OCU36O,B009VBXE8O,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
 shirt.train.04468,random,0,,B0065KQ5RQ,B004B57ZE4,B008VIELZS,Is more charcoal and colorful and is more colorful,KEEP,graphic/text,zhiyuan,pre-label: Claude; orig random ambiguous; redraw R1
-shirt.train.04468,hard,1,0.6553,B0065KQ5RQ,B004K0N7PQ,B008VIELZS,Is more charcoal and colorful and is more colorful,DROP-ambiguous,,zhiyuan,pre-label: Claude
-shirt.train.04468,hard,2,0.6302,B0065KQ5RQ,B00BTHQ1XI,B008VIELZS,Is more charcoal and colorful and is more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.04468,hard,3,0.5694,B0065KQ5RQ,B005E8PKCG,B008VIELZS,Is more charcoal and colorful and is more colorful,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.04468,hard,1,0.6553,B0065KQ5RQ,B004K0N7PQ,B008VIELZS,Is more charcoal and colorful and is more colorful,DROP-valid,,zhiyuan,Dark shirt with a blue graphic may satisfy a broad reading of darker/charcoal and more colorful.
+shirt.train.04468,hard,2,0.6302,B0065KQ5RQ,B00BTHQ1XI,B008VIELZS,Is more charcoal and colorful and is more colorful,DROP-valid,,zhiyuan,Dark charcoal shirt with multicolored DOOM lettering satisfies the requested darker/colorful appearance.
+shirt.train.04468,hard,3,0.5694,B0065KQ5RQ,B005E8PKCG,B008VIELZS,Is more charcoal and colorful and is more colorful,KEEP,pattern,zhiyuan,"The graphic is monochrome white on black, rather than more colorful."
 shirt.train.04468,hard,4,0.5684,B0065KQ5RQ,B00AIHLM6Q,B008VIELZS,Is more charcoal and colorful and is more colorful,,,zhiyuan,
 shirt.train.04468,hard,5,0.561,B0065KQ5RQ,B002LYZPXK,B008VIELZS,Is more charcoal and colorful and is more colorful,,,zhiyuan,
 shirt.train.04468,hard,6,0.5583,B0065KQ5RQ,B005FR7W68,B008VIELZS,Is more charcoal and colorful and is more colorful,,,zhiyuan,
@@ -503,8 +503,8 @@ shirt.train.04468,hard,17,0.5349,B0065KQ5RQ,B008BT8HRU,B008VIELZS,Is more charco
 shirt.train.04468,hard,18,0.5342,B0065KQ5RQ,B004VPW6HU,B008VIELZS,Is more charcoal and colorful and is more colorful,,,zhiyuan,
 shirt.train.04468,hard,19,0.5328,B0065KQ5RQ,B0041P53X4,B008VIELZS,Is more charcoal and colorful and is more colorful,,,zhiyuan,
 shirt.train.04468,hard,20,0.5321,B0065KQ5RQ,B004R697CK,B008VIELZS,Is more charcoal and colorful and is more colorful,,,zhiyuan,
-shirt.train.04765,random,0,0.2717,B009L33NLU,B001GS6O0A,B00251GL3M,is gray with black designs and is gray with black logo,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.04765,hard,1,0.7156,B009L33NLU,B0089OQ7EM,B00251GL3M,is gray with black designs and is gray with black logo,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.04765,random,0,0.2717,B009L33NLU,B001GS6O0A,B00251GL3M,is gray with black designs and is gray with black logo,KEEP,color,zhiyuan,"The candidate is cream/white and has no black design, rather than gray with a black graphic."
+shirt.train.04765,hard,1,0.7156,B009L33NLU,B0089OQ7EM,B00251GL3M,is gray with black designs and is gray with black logo,KEEP,color,zhiyuan,The candidate has a white shirt base rather than gray.
 shirt.train.04765,hard,2,0.7144,B009L33NLU,B003D3NXJG,B00251GL3M,is gray with black designs and is gray with black logo,,,zhiyuan,
 shirt.train.04765,hard,3,0.7143,B009L33NLU,B007L4W30I,B00251GL3M,is gray with black designs and is gray with black logo,,,zhiyuan,
 shirt.train.04765,hard,4,0.7117,B009L33NLU,B008GE8QIK,B00251GL3M,is gray with black designs and is gray with black logo,,,zhiyuan,
@@ -525,8 +525,8 @@ shirt.train.04765,hard,18,0.6614,B009L33NLU,B001KYUWM6,B00251GL3M,is gray with b
 shirt.train.04765,hard,19,0.6596,B009L33NLU,B00DBXL50C,B00251GL3M,is gray with black designs and is gray with black logo,,,zhiyuan,
 shirt.train.04765,hard,20,0.6591,B009L33NLU,B007GYHL78,B00251GL3M,is gray with black designs and is gray with black logo,,,zhiyuan,
 shirt.train.04851,random,0,,B007VYO75W,B004HX87VA,B00333XGDY,has long sleeves and has long sleeves,KEEP,sleeve/length,zhiyuan,pre-label: Claude; orig random fit the request; redraw R1
-shirt.train.04851,hard,1,0.7055,B007VYO75W,B0098GDTFU,B00333XGDY,has long sleeves and has long sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.04851,hard,2,0.6678,B007VYO75W,B00FISJ186,B00333XGDY,has long sleeves and has long sleeves,KEEP,sleeve/length,zhiyuan,pre-label: Claude
+shirt.train.04851,hard,1,0.7055,B007VYO75W,B0098GDTFU,B00333XGDY,has long sleeves and has long sleeves,DROP-valid,,zhiyuan,The candidate has long sleeves and satisfies the stated request.
+shirt.train.04851,hard,2,0.6678,B007VYO75W,B00FISJ186,B00333XGDY,has long sleeves and has long sleeves,KEEP,sleeve/length,zhiyuan,"The candidate has short sleeves, contrary to the requested long sleeves."
 shirt.train.04851,hard,3,0.6614,B007VYO75W,B002UD5V6S,B00333XGDY,has long sleeves and has long sleeves,,,zhiyuan,
 shirt.train.04851,hard,4,0.6455,B007VYO75W,B0035XXYMA,B00333XGDY,has long sleeves and has long sleeves,,,zhiyuan,
 shirt.train.04851,hard,5,0.6407,B007VYO75W,B0069A56ZO,B00333XGDY,has long sleeves and has long sleeves,,,zhiyuan,
@@ -545,9 +545,9 @@ shirt.train.04851,hard,17,0.6124,B007VYO75W,B00A8ZH7O4,B00333XGDY,has long sleev
 shirt.train.04851,hard,18,0.6106,B007VYO75W,B007INQJC0,B00333XGDY,has long sleeves and has long sleeves,,,zhiyuan,
 shirt.train.04851,hard,19,0.6083,B007VYO75W,B00F6FD5UG,B00333XGDY,has long sleeves and has long sleeves,,,zhiyuan,
 shirt.train.04851,hard,20,0.6077,B007VYO75W,B0065OKKAA,B00333XGDY,has long sleeves and has long sleeves,,,zhiyuan,
-shirt.train.04912,random,0,0.3645,B00AZ02ZTO,B007LHXLHO,B00E4AEAGM,has orange words and has red writing on front,KEEP,graphic/text,zhiyuan,pre-label: Claude
-shirt.train.04912,hard,1,0.6387,B00AZ02ZTO,B00FK54J7U,B00E4AEAGM,has orange words and has red writing on front,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.04912,hard,2,0.5877,B00AZ02ZTO,B000GWH17M,B00E4AEAGM,has orange words and has red writing on front,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.04912,random,0,0.3645,B00AZ02ZTO,B007LHXLHO,B00E4AEAGM,has orange words and has red writing on front,KEEP,graphic/text,zhiyuan,The candidate has a skeleton graphic and lacks the requested orange/red front lettering.
+shirt.train.04912,hard,1,0.6387,B00AZ02ZTO,B00FK54J7U,B00E4AEAGM,has orange words and has red writing on front,DROP-valid,,zhiyuan,"The candidate has red front lettering, satisfying the red-writing caption; excluded conservatively because the request also mentions orange."
+shirt.train.04912,hard,2,0.5877,B00AZ02ZTO,B000GWH17M,B00E4AEAGM,has orange words and has red writing on front,KEEP,color,zhiyuan,The candidate has white D.E.A. lettering rather than orange/red lettering.
 shirt.train.04912,hard,3,0.577,B00AZ02ZTO,B009Y0XXAQ,B00E4AEAGM,has orange words and has red writing on front,,,zhiyuan,
 shirt.train.04912,hard,4,0.5696,B00AZ02ZTO,B0013L5KI2,B00E4AEAGM,has orange words and has red writing on front,,,zhiyuan,
 shirt.train.04912,hard,5,0.5528,B00AZ02ZTO,B007JAU6B2,B00E4AEAGM,has orange words and has red writing on front,,,zhiyuan,
@@ -566,8 +566,8 @@ shirt.train.04912,hard,17,0.5165,B00AZ02ZTO,B00B1YQCUQ,B00E4AEAGM,has orange wor
 shirt.train.04912,hard,18,0.5161,B00AZ02ZTO,B0042TNOQW,B00E4AEAGM,has orange words and has red writing on front,,,zhiyuan,
 shirt.train.04912,hard,19,0.5134,B00AZ02ZTO,B008ZHSTZ8,B00E4AEAGM,has orange words and has red writing on front,,,zhiyuan,
 shirt.train.04912,hard,20,0.513,B00AZ02ZTO,B005KKBF9K,B00E4AEAGM,has orange words and has red writing on front,,,zhiyuan,
-shirt.train.04932,random,0,0.4755,B00CCJ35AO,B005GFK1VW,B008CXWFE6,is just words and is black with white text,KEEP,graphic/text,zhiyuan,pre-label: Claude
-shirt.train.04932,hard,1,0.661,B00CCJ35AO,B00AZZM63Y,B008CXWFE6,is just words and is black with white text,KEEP,graphic/text,zhiyuan,pre-label: Claude
+shirt.train.04932,random,0,0.4755,B00CCJ35AO,B005GFK1VW,B008CXWFE6,is just words and is black with white text,KEEP,graphic/text,zhiyuan,The candidate has a gold pictorial chest emblem instead of only white words.
+shirt.train.04932,hard,1,0.661,B00CCJ35AO,B00AZZM63Y,B008CXWFE6,is just words and is black with white text,KEEP,color,zhiyuan,"The candidate is blue with a pictorial TARDIS design, rather than black with only white text."
 shirt.train.04932,hard,2,0.6314,B00CCJ35AO,B00E4799H0,B008CXWFE6,is just words and is black with white text,,,zhiyuan,
 shirt.train.04932,hard,3,0.6,B00CCJ35AO,B00FFSD7FW,B008CXWFE6,is just words and is black with white text,,,zhiyuan,
 shirt.train.04932,hard,4,0.5931,B00CCJ35AO,B00BYIN01I,B008CXWFE6,is just words and is black with white text,,,zhiyuan,
@@ -587,15 +587,15 @@ shirt.train.04932,hard,17,0.5545,B00CCJ35AO,B007LHXLHO,B008CXWFE6,is just words 
 shirt.train.04932,hard,18,0.5543,B00CCJ35AO,B009VE8P1W,B008CXWFE6,is just words and is black with white text,,,zhiyuan,
 shirt.train.04932,hard,19,0.5533,B00CCJ35AO,B008N8KJK2,B008CXWFE6,is just words and is black with white text,,,zhiyuan,
 shirt.train.04932,hard,20,0.5501,B00CCJ35AO,B007WI0AXA,B008CXWFE6,is just words and is black with white text,,,zhiyuan,
-shirt.train.05000,random,0,0.3427,B00C7IQSJ0,B0040UY1NI,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,KEEP,shape/fit,zhiyuan,pre-label: Claude
-shirt.train.05000,hard,1,0.8609,B00C7IQSJ0,B00800BE0M,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05000,hard,2,0.8548,B00C7IQSJ0,B00B5S1JDS,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05000,hard,3,0.8539,B00C7IQSJ0,B0085JR9B6,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-ambiguous,,zhiyuan,pre-label: Claude
-shirt.train.05000,hard,4,0.8509,B00C7IQSJ0,B004QZB32O,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05000,hard,5,0.8415,B00C7IQSJ0,B007B8ROJY,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05000,hard,6,0.8372,B00C7IQSJ0,B00BQ9T4BA,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05000,hard,7,0.8297,B00C7IQSJ0,B00AOA2JIM,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,KEEP,pattern,zhiyuan,pre-label: Claude
-shirt.train.05000,hard,8,0.8297,B00C7IQSJ0,B00C2O32A2,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,,,zhiyuan,
+shirt.train.05000,random,0,0.3427,B00C7IQSJ0,B0040UY1NI,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,KEEP,pattern,zhiyuan,"The candidate is a red short-sleeved tee without horizontal stripes, rather than a revealing striped low-neck tank."
+shirt.train.05000,hard,1,0.8609,B00C7IQSJ0,B00800BE0M,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,The candidate is a low-neck tank with horizontal stripes.
+shirt.train.05000,hard,2,0.8548,B00C7IQSJ0,B00B5S1JDS,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,The candidate is a low-neck tank with horizontal stripes.
+shirt.train.05000,hard,3,0.8539,B00C7IQSJ0,B0085JR9B6,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,The candidate is a low-neck tank with horizontal bands.
+shirt.train.05000,hard,4,0.8509,B00C7IQSJ0,B004QZB32O,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,The candidate is a low-neck tank with horizontal stripes.
+shirt.train.05000,hard,5,0.8415,B00C7IQSJ0,B007B8ROJY,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,The candidate is a low-neck tank with horizontal stripes.
+shirt.train.05000,hard,6,0.8372,B00C7IQSJ0,B00BQ9T4BA,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,The candidate is a low-neck tank with horizontal stripes.
+shirt.train.05000,hard,7,0.8297,B00C7IQSJ0,B00AOA2JIM,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,DROP-valid,,zhiyuan,The low-neck tank has visible fine horizontal stripes and plausibly satisfies the requested neckline and stripe changes.
+shirt.train.05000,hard,8,0.8297,B00C7IQSJ0,B00C2O32A2,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,KEEP,pattern,zhiyuan,The solid cyan tank has no horizontal stripes.
 shirt.train.05000,hard,9,0.8251,B00C7IQSJ0,B00AOI0WO2,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,,,zhiyuan,
 shirt.train.05000,hard,10,0.818,B00C7IQSJ0,B008CK7468,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,,,zhiyuan,
 shirt.train.05000,hard,11,0.8104,B00C7IQSJ0,B00C65PSEK,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,,,zhiyuan,
@@ -608,11 +608,11 @@ shirt.train.05000,hard,17,0.7882,B00C7IQSJ0,B00AQRAT0I,B007HYPNCW,is more reveal
 shirt.train.05000,hard,18,0.7853,B00C7IQSJ0,B009A3MNO4,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,,,zhiyuan,
 shirt.train.05000,hard,19,0.7798,B00C7IQSJ0,B00AVMLMNG,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,,,zhiyuan,
 shirt.train.05000,hard,20,0.7771,B00C7IQSJ0,B006FZC0EI,B007HYPNCW,is more revealing and has horizontal stripes and deeper neckline,,,zhiyuan,
-shirt.train.05071,random,0,0.1956,B007CIXS66,B00C5S0M76,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.05071,hard,1,0.7687,B007CIXS66,B004QIVQ82,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05071,hard,2,0.7456,B007CIXS66,B0007PN11S,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,DROP-ambiguous,,zhiyuan,pre-label: Claude
-shirt.train.05071,hard,3,0.7401,B007CIXS66,B0041ILULK,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,DROP-ambiguous,,zhiyuan,pre-label: Claude
-shirt.train.05071,hard,4,0.7224,B007CIXS66,B000IM409M,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,KEEP,sleeve/length,zhiyuan,pre-label: Claude
+shirt.train.05071,random,0,0.1956,B007CIXS66,B00C5S0M76,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,KEEP,color,zhiyuan,The candidate is black rather than a brighter color.
+shirt.train.05071,hard,1,0.7687,B007CIXS66,B004QIVQ82,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,DROP-valid,,zhiyuan,Bright red short sleeves satisfy the request.
+shirt.train.05071,hard,2,0.7456,B007CIXS66,B0007PN11S,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,DROP-valid,,zhiyuan,Light yellow short sleeves plausibly satisfy the brighter-color and shorter-sleeve request.
+shirt.train.05071,hard,3,0.7401,B007CIXS66,B0041ILULK,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,DROP-valid,,zhiyuan,Burgundy/cream short sleeves plausibly satisfy a more chromatic color than the gray reference. Excluded conservatively rather than used as a color negative.
+shirt.train.05071,hard,4,0.7224,B007CIXS66,B000IM409M,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,KEEP,sleeve/length,zhiyuan,"The candidate has long sleeves, contrary to the shorter-sleeve request."
 shirt.train.05071,hard,5,0.7168,B007CIXS66,B0013L09M4,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,,,zhiyuan,
 shirt.train.05071,hard,6,0.7146,B007CIXS66,B000ALY30W,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,,,zhiyuan,
 shirt.train.05071,hard,7,0.7133,B007CIXS66,B004X63FH2,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,,,zhiyuan,
@@ -629,9 +629,9 @@ shirt.train.05071,hard,17,0.6932,B007CIXS66,B003ZWM7DS,B000FJ9CLO,is brighter in
 shirt.train.05071,hard,18,0.6931,B007CIXS66,B00543ZHQK,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,,,zhiyuan,
 shirt.train.05071,hard,19,0.6928,B007CIXS66,B009UWS7EK,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,,,zhiyuan,
 shirt.train.05071,hard,20,0.6911,B007CIXS66,B00CEYG1QC,B000FJ9CLO,is brighter in color with shorter sleeves and has shorter sleeves,,,zhiyuan,
-shirt.train.05263,random,0,0.4598,B003PDNNJO,B00C04DUAQ,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.05263,hard,1,0.8335,B003PDNNJO,B0080G1H62,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.05263,hard,2,0.8291,B003PDNNJO,B00937ZLU0,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,,,zhiyuan,
+shirt.train.05263,random,0,0.4598,B003PDNNJO,B00C04DUAQ,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,KEEP,sleeve/length,zhiyuan,"The candidate is short-sleeved and red, not long-sleeved gray."
+shirt.train.05263,hard,1,0.8335,B003PDNNJO,B0080G1H62,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,DROP-valid,,zhiyuan,"The long-sleeved shirt is blue-gray, accepted here as within the requested gray color range."
+shirt.train.05263,hard,2,0.8291,B003PDNNJO,B00937ZLU0,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,KEEP,color,zhiyuan,The shirt is black rather than the requested gray.
 shirt.train.05263,hard,3,0.8224,B003PDNNJO,B008YCXE86,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,,,zhiyuan,
 shirt.train.05263,hard,4,0.8175,B003PDNNJO,B006BJ0OEG,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,,,zhiyuan,
 shirt.train.05263,hard,5,0.8103,B003PDNNJO,B004M17TT8,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,,,zhiyuan,
@@ -650,12 +650,12 @@ shirt.train.05263,hard,17,0.7887,B003PDNNJO,B00B59OVXW,B00CLVMH34,is long sleeve
 shirt.train.05263,hard,18,0.7882,B003PDNNJO,B004SKM6SC,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,,,zhiyuan,
 shirt.train.05263,hard,19,0.7878,B003PDNNJO,B00BQW6MX0,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,,,zhiyuan,
 shirt.train.05263,hard,20,0.7874,B003PDNNJO,B00691HWXW,B00CLVMH34,is long sleeved gray shirt and has longer sleeves,,,zhiyuan,
-shirt.train.05658,random,0,0.5066,B00A8ZF07A,B001EHDGV8,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,KEEP,sleeve/length,zhiyuan,pre-label: Claude
-shirt.train.05658,hard,1,0.6907,B00A8ZF07A,B000NPI86A,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05658,hard,2,0.6583,B00A8ZF07A,B009WWTSUA,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05658,hard,3,0.637,B00A8ZF07A,B009O17JVE,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05658,hard,4,0.631,B00A8ZF07A,B0081BYKMO,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05658,hard,5,0.6283,B00A8ZF07A,B00CTHPD8Q,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.05658,random,0,0.5066,B00A8ZF07A,B001EHDGV8,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,KEEP,sleeve/length,zhiyuan,The candidate is white with long sleeves rather than more colorful with short sleeves.
+shirt.train.05658,hard,1,0.6907,B00A8ZF07A,B000NPI86A,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,DROP-valid,,zhiyuan,Short sleeves with a multicolored space print satisfy the request.
+shirt.train.05658,hard,2,0.6583,B00A8ZF07A,B009WWTSUA,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,DROP-valid,,zhiyuan,Short sleeves and a vivid multicolored print satisfy the request.
+shirt.train.05658,hard,3,0.637,B00A8ZF07A,B009O17JVE,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,DROP-valid,,zhiyuan,Short sleeves and a vivid multicolored print satisfy the request.
+shirt.train.05658,hard,4,0.631,B00A8ZF07A,B0081BYKMO,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,DROP-valid,,zhiyuan,The short-sleeved shirt has a vivid blue landscape print and plausibly satisfies the more-colorful request.
+shirt.train.05658,hard,5,0.6283,B00A8ZF07A,B00CTHPD8Q,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,KEEP,color,zhiyuan,The print is black and white rather than more colorful.
 shirt.train.05658,hard,6,0.6274,B00A8ZF07A,B00A8ZH7O4,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,,,zhiyuan,
 shirt.train.05658,hard,7,0.6215,B00A8ZF07A,B001L3GYSW,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,,,zhiyuan,
 shirt.train.05658,hard,8,0.6191,B00A8ZF07A,B00BT90QDW,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,,,zhiyuan,
@@ -671,18 +671,18 @@ shirt.train.05658,hard,17,0.596,B00A8ZF07A,B00AH7ICYC,B00E0I9FNQ,is more colorfu
 shirt.train.05658,hard,18,0.5922,B00A8ZF07A,B000N3037Y,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,,,zhiyuan,
 shirt.train.05658,hard,19,0.5915,B00A8ZF07A,B001LFDMBM,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,,,zhiyuan,
 shirt.train.05658,hard,20,0.5895,B00A8ZF07A,B007TTBA8Q,B00E0I9FNQ,is more colorful and has short sleeves and has short sleeves and more colorful,,,zhiyuan,
-shirt.train.05695,random,0,0.4555,B0080CBVRQ,B0036WSZVA,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,1,0.7483,B0080CBVRQ,B003DI8RDI,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,2,0.717,B0080CBVRQ,B004SFEZQS,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,3,0.7146,B0080CBVRQ,B005A7CGDC,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,4,0.7126,B0080CBVRQ,B0033YYET8,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,5,0.7092,B0080CBVRQ,B007Z4WQRY,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,6,0.7005,B0080CBVRQ,B009Z3ZUCG,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,7,0.6776,B0080CBVRQ,B009EA878Y,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,8,0.6765,B0080CBVRQ,B008GE8QIK,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,9,0.672,B0080CBVRQ,B00D25SLQU,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,10,0.6655,B0080CBVRQ,B007K459GO,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05695,hard,11,0.6627,B0080CBVRQ,B0018DVU2A,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.05695,random,0,0.4555,B0080CBVRQ,B0036WSZVA,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,KEEP,color,zhiyuan,"The shirt is darker, but its small pink logo leaves it visually simpler rather than more colorful than the reference collage."
+shirt.train.05695,hard,1,0.7483,B0080CBVRQ,B003DI8RDI,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base with a different multicolored graphic satisfies the request.
+shirt.train.05695,hard,2,0.717,B0080CBVRQ,B004SFEZQS,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base with a different multicolored graphic satisfies the request.
+shirt.train.05695,hard,3,0.7146,B0080CBVRQ,B005A7CGDC,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base with a different multicolored graphic satisfies the request.
+shirt.train.05695,hard,4,0.7126,B0080CBVRQ,B0033YYET8,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base with a different multicolored graphic satisfies the request.
+shirt.train.05695,hard,5,0.7092,B0080CBVRQ,B007Z4WQRY,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base with a different multicolored graphic satisfies the request.
+shirt.train.05695,hard,6,0.7005,B0080CBVRQ,B009Z3ZUCG,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base with a different multicolored graphic satisfies the request.
+shirt.train.05695,hard,7,0.6776,B0080CBVRQ,B009EA878Y,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base with a different multicolored graphic satisfies the request.
+shirt.train.05695,hard,8,0.6765,B0080CBVRQ,B008GE8QIK,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,"The brown-gray base is darker than the cream reference, and the different multicolored graphic satisfies a relative reading of darker/more black."
+shirt.train.05695,hard,9,0.672,B0080CBVRQ,B00D25SLQU,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base and a multicolored graphic plausibly satisfy the request.
+shirt.train.05695,hard,10,0.6655,B0080CBVRQ,B007K459GO,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,DROP-valid,,zhiyuan,Black base and a multicolored graphic plausibly satisfy the request.
+shirt.train.05695,hard,11,0.6627,B0080CBVRQ,B0018DVU2A,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,KEEP,color,zhiyuan,The all-over multicolored Mario shirt has no predominantly dark/black base and does not satisfy the darker/more-black edit.
 shirt.train.05695,hard,12,0.662,B0080CBVRQ,B009SRQ7YO,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,,,zhiyuan,
 shirt.train.05695,hard,13,0.6579,B0080CBVRQ,B003Y08ZN2,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,,,zhiyuan,
 shirt.train.05695,hard,14,0.6571,B0080CBVRQ,B00DNIMF3G,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,,,zhiyuan,
@@ -692,9 +692,9 @@ shirt.train.05695,hard,17,0.6551,B0080CBVRQ,B002R2Q0ZS,B005HIR3IM,is darker and 
 shirt.train.05695,hard,18,0.6515,B0080CBVRQ,B004D63IBA,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,,,zhiyuan,
 shirt.train.05695,hard,19,0.6513,B0080CBVRQ,B007VXO9BU,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,,,zhiyuan,
 shirt.train.05695,hard,20,0.6501,B0080CBVRQ,B00CFGT2U6,B005HIR3IM,is darker and has different graphics and It is more black and more colorful,,,zhiyuan,
-shirt.train.05811,random,0,0.4283,B001GPMC3G,B003WLZX38,B00ARUJIJ2,Is more red and logo and it is red,KEEP,color,zhiyuan,pre-label: Claude
-shirt.train.05811,hard,1,0.6767,B001GPMC3G,B007ZNLFKY,B00ARUJIJ2,Is more red and logo and it is red,DROP-valid,,zhiyuan,pre-label: Claude
-shirt.train.05811,hard,2,0.6722,B001GPMC3G,B0098YZADG,B00ARUJIJ2,Is more red and logo and it is red,KEEP,color,zhiyuan,pre-label: Claude
+shirt.train.05811,random,0,0.4283,B001GPMC3G,B003WLZX38,B00ARUJIJ2,Is more red and logo and it is red,KEEP,color,zhiyuan,The candidate is gray rather than red.
+shirt.train.05811,hard,1,0.6767,B001GPMC3G,B007ZNLFKY,B00ARUJIJ2,Is more red and logo and it is red,DROP-valid,,zhiyuan,"The candidate is red and has a large logo, satisfying the request."
+shirt.train.05811,hard,2,0.6722,B001GPMC3G,B0098YZADG,B00ARUJIJ2,Is more red and logo and it is red,KEEP,color,zhiyuan,The shirt is dark brown/black rather than red; red lettering alone does not make the shirt red.
 shirt.train.05811,hard,3,0.6539,B001GPMC3G,B0091DZP1G,B00ARUJIJ2,Is more red and logo and it is red,,,zhiyuan,
 shirt.train.05811,hard,4,0.6213,B001GPMC3G,B00AZWM3I0,B00ARUJIJ2,Is more red and logo and it is red,,,zhiyuan,
 shirt.train.05811,hard,5,0.6134,B001GPMC3G,B00BWCMOOA,B00ARUJIJ2,Is more red and logo and it is red,,,zhiyuan,

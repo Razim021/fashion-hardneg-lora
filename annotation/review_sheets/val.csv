@@ -713,10 +713,10 @@ shirt.train.05811,hard,17,0.5829,B001GPMC3G,B004FTPY9O,B00ARUJIJ2,Is more red an
 shirt.train.05811,hard,18,0.5816,B001GPMC3G,B007E5DGBO,B00ARUJIJ2,Is more red and logo and it is red,,,zhiyuan,
 shirt.train.05811,hard,19,0.5798,B001GPMC3G,B004HHO1MA,B00ARUJIJ2,Is more red and logo and it is red,,,zhiyuan,
 shirt.train.05811,hard,20,0.5787,B001GPMC3G,B005FS7LEK,B00ARUJIJ2,Is more red and logo and it is red,,,zhiyuan,
-shirt.train.05836,random,0,0.3664,B00AOI98NI,B004AM2FU2,B006WVIRWO,is darker and not a gradient and Is black in color,KEEP,color,jifan,pre-label: Claude
-shirt.train.05836,hard,1,0.6647,B00AOI98NI,B007X2DKWI,B006WVIRWO,is darker and not a gradient and Is black in color,DROP-valid,,jifan,pre-label: Claude
-shirt.train.05836,hard,2,0.6606,B00AOI98NI,B0049PEQZ2,B006WVIRWO,is darker and not a gradient and Is black in color,DROP-valid,,jifan,pre-label: Claude
-shirt.train.05836,hard,3,0.6569,B00AOI98NI,B004RMOW5Q,B006WVIRWO,is darker and not a gradient and Is black in color,KEEP,color,jifan,pre-label: Claude
+shirt.train.05836,random,0,0.3664,B00AOI98NI,B004AM2FU2,B006WVIRWO,is darker and not a gradient and Is black in color,KEEP,color,jifan,
+shirt.train.05836,hard,1,0.6647,B00AOI98NI,B007X2DKWI,B006WVIRWO,is darker and not a gradient and Is black in color,DROP-valid,,jifan,
+shirt.train.05836,hard,2,0.6606,B00AOI98NI,B0049PEQZ2,B006WVIRWO,is darker and not a gradient and Is black in color,DROP-valid,,jifan,
+shirt.train.05836,hard,3,0.6569,B00AOI98NI,B004RMOW5Q,B006WVIRWO,is darker and not a gradient and Is black in color,KEEP,color,jifan,
 shirt.train.05836,hard,4,0.6549,B00AOI98NI,B009AVT3U8,B006WVIRWO,is darker and not a gradient and Is black in color,,,jifan,
 shirt.train.05836,hard,5,0.6503,B00AOI98NI,B004M5I4JI,B006WVIRWO,is darker and not a gradient and Is black in color,,,jifan,
 shirt.train.05836,hard,6,0.649,B00AOI98NI,B007TXNW9M,B006WVIRWO,is darker and not a gradient and Is black in color,,,jifan,
@@ -734,9 +734,9 @@ shirt.train.05836,hard,17,0.6324,B00AOI98NI,B00ANJ1IQ8,B006WVIRWO,is darker and 
 shirt.train.05836,hard,18,0.6315,B00AOI98NI,B005TG0JVU,B006WVIRWO,is darker and not a gradient and Is black in color,,,jifan,
 shirt.train.05836,hard,19,0.6313,B00AOI98NI,B00AHAH0Z6,B006WVIRWO,is darker and not a gradient and Is black in color,,,jifan,
 shirt.train.05836,hard,20,0.6283,B00AOI98NI,B00AY0JR28,B006WVIRWO,is darker and not a gradient and Is black in color,,,jifan,
-shirt.train.05864,random,0,0.3717,B007JOQHUW,B008YD7MGK,B002J6DU2I,is millitary and is a blue tee shirt,KEEP,graphic/text,jifan,pre-label: Claude
-shirt.train.05864,hard,1,0.6234,B007JOQHUW,B004N1PWSM,B002J6DU2I,is millitary and is a blue tee shirt,DROP-valid,,jifan,pre-label: Claude
-shirt.train.05864,hard,2,0.6189,B007JOQHUW,B005CDB0HW,B002J6DU2I,is millitary and is a blue tee shirt,KEEP,color,jifan,pre-label: Claude
+shirt.train.05864,random,0,0.3717,B007JOQHUW,B008YD7MGK,B002J6DU2I,is millitary and is a blue tee shirt,KEEP,shape/fit,jifan,
+shirt.train.05864,hard,1,0.6234,B007JOQHUW,B004N1PWSM,B002J6DU2I,is millitary and is a blue tee shirt,DROP-valid,,jifan,
+shirt.train.05864,hard,2,0.6189,B007JOQHUW,B005CDB0HW,B002J6DU2I,is millitary and is a blue tee shirt,KEEP,color,jifan,
 shirt.train.05864,hard,3,0.6042,B007JOQHUW,B0058OR2KY,B002J6DU2I,is millitary and is a blue tee shirt,,,jifan,
 shirt.train.05864,hard,4,0.5972,B007JOQHUW,B005BFQQSO,B002J6DU2I,is millitary and is a blue tee shirt,,,jifan,
 shirt.train.05864,hard,5,0.5862,B007JOQHUW,B002J6M5J2,B002J6DU2I,is millitary and is a blue tee shirt,,,jifan,
@@ -755,9 +755,9 @@ shirt.train.05864,hard,17,0.5558,B007JOQHUW,B00AE1GTRS,B002J6DU2I,is millitary a
 shirt.train.05864,hard,18,0.554,B007JOQHUW,B004JHPBRM,B002J6DU2I,is millitary and is a blue tee shirt,,,jifan,
 shirt.train.05864,hard,19,0.5488,B007JOQHUW,B006YHPRJW,B002J6DU2I,is millitary and is a blue tee shirt,,,jifan,
 shirt.train.05864,hard,20,0.5481,B007JOQHUW,B006EKJFNI,B002J6DU2I,is millitary and is a blue tee shirt,,,jifan,
-shirt.val.00113,random,0,0.5074,B007TM9B70,B002ZCYF34,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,KEEP,sleeve/length,jifan,pre-label: Claude
-shirt.val.00113,hard,1,0.7604,B007TM9B70,B0037KPXMK,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00113,hard,2,0.7277,B007TM9B70,B003BTH1TK,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,KEEP,sleeve/length,jifan,pre-label: Claude
+shirt.val.00113,random,0,0.5074,B007TM9B70,B002ZCYF34,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,KEEP,color,jifan,
+shirt.val.00113,hard,1,0.7604,B007TM9B70,B0037KPXMK,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,DROP-valid,,jifan,
+shirt.val.00113,hard,2,0.7277,B007TM9B70,B003BTH1TK,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,KEEP,sleeve/length,jifan,
 shirt.val.00113,hard,3,0.7241,B007TM9B70,B006HT51QQ,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,,,jifan,
 shirt.val.00113,hard,4,0.7049,B007TM9B70,B007EAJWVC,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,,,jifan,
 shirt.val.00113,hard,5,0.704,B007TM9B70,B001LF6P3O,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,,,jifan,
@@ -776,7 +776,7 @@ shirt.val.00113,hard,17,0.663,B007TM9B70,B00143RNKM,B009G0S8CM,longer sleeves an
 shirt.val.00113,hard,18,0.6609,B007TM9B70,B00B2JD14A,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,,,jifan,
 shirt.val.00113,hard,19,0.6579,B007TM9B70,B0085PACXM,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,,,jifan,
 shirt.val.00113,hard,20,0.6579,B007TM9B70,B00CET1WJS,B009G0S8CM,longer sleeves and blue and is long sleeved and solid blue,,,jifan,
-shirt.val.00372,random,0,0.3943,B0059DQYU8,B0072K0LV4,B005N1I9TK,is cream colored with a different logo and is darker,BAD-QUERY,,jifan,pre-label: Claude; request says cream; target is black
+shirt.val.00372,random,0,0.3943,B0059DQYU8,B0072K0LV4,B005N1I9TK,is cream colored with a different logo and is darker,BAD-QUERY,,jifan,"the target T-shirt is black, but the description says cream-colored."
 shirt.val.00372,hard,1,0.5715,B0059DQYU8,B0089H17MG,B005N1I9TK,is cream colored with a different logo and is darker,,,jifan,
 shirt.val.00372,hard,2,0.5471,B0059DQYU8,B00164GQDY,B005N1I9TK,is cream colored with a different logo and is darker,,,jifan,
 shirt.val.00372,hard,3,0.539,B0059DQYU8,B005OCC06G,B005N1I9TK,is cream colored with a different logo and is darker,,,jifan,
@@ -797,9 +797,9 @@ shirt.val.00372,hard,17,0.4988,B0059DQYU8,B008RB47BW,B005N1I9TK,is cream colored
 shirt.val.00372,hard,18,0.4988,B0059DQYU8,B001G0D1TA,B005N1I9TK,is cream colored with a different logo and is darker,,,jifan,
 shirt.val.00372,hard,19,0.4982,B0059DQYU8,B00DPARIO8,B005N1I9TK,is cream colored with a different logo and is darker,,,jifan,
 shirt.val.00372,hard,20,0.4977,B0059DQYU8,B00CL066E6,B005N1I9TK,is cream colored with a different logo and is darker,,,jifan,
-shirt.val.00617,random,0,0.3951,B00AH7QE2Y,B00AKQGLFC,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,KEEP,color,jifan,pre-label: Claude
-shirt.val.00617,hard,1,0.6441,B00AH7QE2Y,B000IZ8TJQ,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00617,hard,2,0.644,B00AH7QE2Y,B00BWDI3PI,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,KEEP,color,jifan,pre-label: Claude
+shirt.val.00617,random,0,0.3951,B00AH7QE2Y,B00AKQGLFC,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,KEEP,color,jifan,
+shirt.val.00617,hard,1,0.6441,B00AH7QE2Y,B000IZ8TJQ,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,DROP-valid,,jifan,
+shirt.val.00617,hard,2,0.644,B00AH7QE2Y,B00BWDI3PI,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,KEEP,color,jifan,
 shirt.val.00617,hard,3,0.6215,B00AH7QE2Y,B00CB3CALQ,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,,,jifan,
 shirt.val.00617,hard,4,0.5986,B00AH7QE2Y,B005M29SMC,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,,,jifan,
 shirt.val.00617,hard,5,0.5768,B00AH7QE2Y,B00BJ9FANS,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,,,jifan,
@@ -818,10 +818,10 @@ shirt.val.00617,hard,17,0.5219,B00AH7QE2Y,B006GEPCY8,B00B2NNXBM,is a green color
 shirt.val.00617,hard,18,0.5218,B00AH7QE2Y,B001LFQ1NI,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,,,jifan,
 shirt.val.00617,hard,19,0.5213,B00AH7QE2Y,B009DNTRHM,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,,,jifan,
 shirt.val.00617,hard,20,0.5213,B00AH7QE2Y,B007JWZ6KQ,B00B2NNXBM,is a green colored shirt with an image and is army green and has less animated graphics,,,jifan,
-shirt.val.00706,random,0,,B00B92J932,B008PUOR92,B0041I3CNO,is short sleeved and has a larger design on it,KEEP,graphic/text,jifan,pre-label: Claude; orig random B003XNYJ4O fit the request (DROP-valid); redraw R1
-shirt.val.00706,hard,1,0.7364,B00B92J932,B00ATSP92W,B0041I3CNO,is short sleeved and has a larger design on it,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00706,hard,2,0.7149,B00B92J932,B009KGPZW8,B0041I3CNO,is short sleeved and has a larger design on it,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00706,hard,3,0.7084,B00B92J932,B008BT8HRU,B0041I3CNO,is short sleeved and has a larger design on it,KEEP,graphic/text,jifan,pre-label: Claude
+shirt.val.00706,random,0,,B00B92J932,B008PUOR92,B0041I3CNO,is short sleeved and has a larger design on it,KEEP,graphic/text,jifan,orig random B003XNYJ4O fit the request (DROP-valid); redraw R1
+shirt.val.00706,hard,1,0.7364,B00B92J932,B00ATSP92W,B0041I3CNO,is short sleeved and has a larger design on it,DROP-valid,,jifan,
+shirt.val.00706,hard,2,0.7149,B00B92J932,B009KGPZW8,B0041I3CNO,is short sleeved and has a larger design on it,DROP-valid,,jifan,
+shirt.val.00706,hard,3,0.7084,B00B92J932,B008BT8HRU,B0041I3CNO,is short sleeved and has a larger design on it,KEEP,pattern,jifan,
 shirt.val.00706,hard,4,0.7054,B00B92J932,B004WBZKA8,B0041I3CNO,is short sleeved and has a larger design on it,,,jifan,
 shirt.val.00706,hard,5,0.7033,B00B92J932,B009Z3XVPE,B0041I3CNO,is short sleeved and has a larger design on it,,,jifan,
 shirt.val.00706,hard,6,0.7014,B00B92J932,B00AH7ICYC,B0041I3CNO,is short sleeved and has a larger design on it,,,jifan,
@@ -839,29 +839,29 @@ shirt.val.00706,hard,17,0.6695,B00B92J932,B009LVN6P0,B0041I3CNO,is short sleeved
 shirt.val.00706,hard,18,0.6688,B00B92J932,B00B0ONOHG,B0041I3CNO,is short sleeved and has a larger design on it,,,jifan,
 shirt.val.00706,hard,19,0.6672,B00B92J932,B008H4A4XO,B0041I3CNO,is short sleeved and has a larger design on it,,,jifan,
 shirt.val.00706,hard,20,0.6644,B00B92J932,B000XKD0VS,B0041I3CNO,is short sleeved and has a larger design on it,,,jifan,
-shirt.val.00778,random,0,0.4506,B005FS7LEK,B003ILJI60,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,KEEP,pattern,jifan,pre-label: Claude; no hard KEEP in top 20 (all plaid button-ups) -> omit
-shirt.val.00778,hard,1,0.8939,B005FS7LEK,B007788YF6,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,2,0.8924,B005FS7LEK,B004UKOSUE,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,3,0.8893,B005FS7LEK,B00B5PW9EY,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,4,0.8872,B005FS7LEK,B0085BB5IM,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,5,0.8845,B005FS7LEK,B007JR86O4,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,6,0.8764,B005FS7LEK,B004TRQ4V4,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,7,0.8728,B005FS7LEK,B008PDGXJ6,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,8,0.8721,B005FS7LEK,B00AK4BRYY,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,9,0.8715,B005FS7LEK,B009EUISLA,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,10,0.8703,B005FS7LEK,B0055AWKYY,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,11,0.8677,B005FS7LEK,B0048KQH14,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,12,0.8622,B005FS7LEK,B00AOI4WAM,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,13,0.8611,B005FS7LEK,B007EJXFAW,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,14,0.8608,B005FS7LEK,B00B5FTFHS,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,15,0.859,B005FS7LEK,B00BU12D0I,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,16,0.8589,B005FS7LEK,B004FPY08E,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,17,0.8568,B005FS7LEK,B00B7M2MO2,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,18,0.8567,B005FS7LEK,B00CC719WM,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,19,0.8562,B005FS7LEK,B006Y6GKXA,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00778,hard,20,0.856,B005FS7LEK,B004M5I1SW,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,pre-label: Claude
-shirt.val.00854,random,0,0.2865,B00AZLZ8UQ,B009T5NKNQ,B00008JPSN,has a blue tie and is white with a blue tie,KEEP,color,jifan,pre-label: Claude
-shirt.val.00854,hard,1,0.7595,B00AZLZ8UQ,B008K677UC,B00008JPSN,has a blue tie and is white with a blue tie,KEEP,color,jifan,pre-label: Claude
+shirt.val.00778,random,0,0.4506,B005FS7LEK,B003ILJI60,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,KEEP,shape/fit,jifan,
+shirt.val.00778,hard,1,0.8939,B005FS7LEK,B007788YF6,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,2,0.8924,B005FS7LEK,B004UKOSUE,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,3,0.8893,B005FS7LEK,B00B5PW9EY,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,4,0.8872,B005FS7LEK,B0085BB5IM,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,5,0.8845,B005FS7LEK,B007JR86O4,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,6,0.8764,B005FS7LEK,B004TRQ4V4,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,7,0.8728,B005FS7LEK,B008PDGXJ6,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,8,0.8721,B005FS7LEK,B00AK4BRYY,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,9,0.8715,B005FS7LEK,B009EUISLA,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,10,0.8703,B005FS7LEK,B0055AWKYY,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,11,0.8677,B005FS7LEK,B0048KQH14,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,12,0.8622,B005FS7LEK,B00AOI4WAM,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,13,0.8611,B005FS7LEK,B007EJXFAW,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,14,0.8608,B005FS7LEK,B00B5FTFHS,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,15,0.859,B005FS7LEK,B00BU12D0I,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,16,0.8589,B005FS7LEK,B004FPY08E,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,17,0.8568,B005FS7LEK,B00B7M2MO2,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,18,0.8567,B005FS7LEK,B00CC719WM,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,19,0.8562,B005FS7LEK,B006Y6GKXA,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00778,hard,20,0.856,B005FS7LEK,B004M5I1SW,B007GF53EK,is more formal with buttons and a print and Is plaid button-up,DROP-valid,,jifan,
+shirt.val.00854,random,0,0.2865,B00AZLZ8UQ,B009T5NKNQ,B00008JPSN,has a blue tie and is white with a blue tie,KEEP,color,jifan,
+shirt.val.00854,hard,1,0.7595,B00AZLZ8UQ,B008K677UC,B00008JPSN,has a blue tie and is white with a blue tie,KEEP,color,jifan,
 shirt.val.00854,hard,2,0.7469,B00AZLZ8UQ,B0014QPMUW,B00008JPSN,has a blue tie and is white with a blue tie,,,jifan,
 shirt.val.00854,hard,3,0.7179,B00AZLZ8UQ,B009MBALJ8,B00008JPSN,has a blue tie and is white with a blue tie,,,jifan,
 shirt.val.00854,hard,4,0.7105,B00AZLZ8UQ,B000VDEF02,B00008JPSN,has a blue tie and is white with a blue tie,,,jifan,
@@ -881,18 +881,18 @@ shirt.val.00854,hard,17,0.607,B00AZLZ8UQ,B00BVBCRT4,B00008JPSN,has a blue tie an
 shirt.val.00854,hard,18,0.6051,B00AZLZ8UQ,B00ABI26LM,B00008JPSN,has a blue tie and is white with a blue tie,,,jifan,
 shirt.val.00854,hard,19,0.6047,B00AZLZ8UQ,B0013Z739M,B00008JPSN,has a blue tie and is white with a blue tie,,,jifan,
 shirt.val.00854,hard,20,0.598,B00AZLZ8UQ,B007N13RVI,B00008JPSN,has a blue tie and is white with a blue tie,,,jifan,
-shirt.val.01046,random,0,0.4721,B009G0S8CM,B00BP47QWK,B00A2HPEZ2,is dark colored and is darker,KEEP,color,jifan,pre-label: Claude
-shirt.val.01046,hard,1,0.8993,B009G0S8CM,B0058Y7Z0G,B00A2HPEZ2,is dark colored and is darker,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01046,hard,2,0.897,B009G0S8CM,B005KP3UPW,B00A2HPEZ2,is dark colored and is darker,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01046,hard,3,0.891,B009G0S8CM,B004JF4I3C,B00A2HPEZ2,is dark colored and is darker,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01046,hard,4,0.8857,B009G0S8CM,B0089SY3YO,B00A2HPEZ2,is dark colored and is darker,DROP-ambiguous,,jifan,pre-label: Claude
-shirt.val.01046,hard,5,0.8838,B009G0S8CM,B008YCXE86,B00A2HPEZ2,is dark colored and is darker,DROP-ambiguous,,jifan,pre-label: Claude
-shirt.val.01046,hard,6,0.8772,B009G0S8CM,B00B5PWEOY,B00A2HPEZ2,is dark colored and is darker,DROP-ambiguous,,jifan,pre-label: Claude
-shirt.val.01046,hard,7,0.8766,B009G0S8CM,B0080G1H62,B00A2HPEZ2,is dark colored and is darker,DROP-ambiguous,,jifan,pre-label: Claude
-shirt.val.01046,hard,8,0.8752,B009G0S8CM,B005FOSLHK,B00A2HPEZ2,is dark colored and is darker,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01046,hard,9,0.8745,B009G0S8CM,B005JQWVGQ,B00A2HPEZ2,is dark colored and is darker,DROP-ambiguous,,jifan,pre-label: Claude
-shirt.val.01046,hard,10,0.8732,B009G0S8CM,B006BJ0OEG,B00A2HPEZ2,is dark colored and is darker,DROP-ambiguous,,jifan,pre-label: Claude
-shirt.val.01046,hard,11,0.8714,B009G0S8CM,B00AOI8ZZA,B00A2HPEZ2,is dark colored and is darker,KEEP,color,jifan,pre-label: Claude
+shirt.val.01046,random,0,0.4721,B009G0S8CM,B00BP47QWK,B00A2HPEZ2,is dark colored and is darker,KEEP,color,jifan,
+shirt.val.01046,hard,1,0.8993,B009G0S8CM,B0058Y7Z0G,B00A2HPEZ2,is dark colored and is darker,KEEP,pattern,jifan,
+shirt.val.01046,hard,2,0.897,B009G0S8CM,B005KP3UPW,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,3,0.891,B009G0S8CM,B004JF4I3C,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,4,0.8857,B009G0S8CM,B0089SY3YO,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,5,0.8838,B009G0S8CM,B008YCXE86,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,6,0.8772,B009G0S8CM,B00B5PWEOY,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,7,0.8766,B009G0S8CM,B0080G1H62,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,8,0.8752,B009G0S8CM,B005FOSLHK,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,9,0.8745,B009G0S8CM,B005JQWVGQ,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,10,0.8732,B009G0S8CM,B006BJ0OEG,B00A2HPEZ2,is dark colored and is darker,,,jifan,
+shirt.val.01046,hard,11,0.8714,B009G0S8CM,B00AOI8ZZA,B00A2HPEZ2,is dark colored and is darker,,,jifan,
 shirt.val.01046,hard,12,0.8689,B009G0S8CM,B008BSWH22,B00A2HPEZ2,is dark colored and is darker,,,jifan,
 shirt.val.01046,hard,13,0.8683,B009G0S8CM,B0080G1BYA,B00A2HPEZ2,is dark colored and is darker,,,jifan,
 shirt.val.01046,hard,14,0.8681,B009G0S8CM,B005DIINU8,B00A2HPEZ2,is dark colored and is darker,,,jifan,
@@ -902,7 +902,7 @@ shirt.val.01046,hard,17,0.8636,B009G0S8CM,B0087B04FU,B00A2HPEZ2,is dark colored 
 shirt.val.01046,hard,18,0.862,B009G0S8CM,B008CE64R4,B00A2HPEZ2,is dark colored and is darker,,,jifan,
 shirt.val.01046,hard,19,0.8612,B009G0S8CM,B004H7SA6S,B00A2HPEZ2,is dark colored and is darker,,,jifan,
 shirt.val.01046,hard,20,0.861,B009G0S8CM,B007CIXS66,B00A2HPEZ2,is dark colored and is darker,,,jifan,
-shirt.val.01132,random,0,0.4858,B002RL87FK,B0070A2TVQ,B00CJSTVJC,more colorful print and black and turquoise stripes,BAD-QUERY,,jifan,pre-label: Claude; request says turquoise stripes; target has none
+shirt.val.01132,random,0,0.4858,B002RL87FK,B0070A2TVQ,B00CJSTVJC,more colorful print and black and turquoise stripes,BAD-QUERY,,jifan,"The target has a colorful dragon graphic, but no black and turquoise stripes."
 shirt.val.01132,hard,1,0.646,B002RL87FK,B000C7759U,B00CJSTVJC,more colorful print and black and turquoise stripes,,,jifan,
 shirt.val.01132,hard,2,0.642,B002RL87FK,B003XMRTL0,B00CJSTVJC,more colorful print and black and turquoise stripes,,,jifan,
 shirt.val.01132,hard,3,0.6308,B002RL87FK,B001FV4SLA,B00CJSTVJC,more colorful print and black and turquoise stripes,,,jifan,
@@ -923,8 +923,8 @@ shirt.val.01132,hard,17,0.5927,B002RL87FK,B005Q9L1I0,B00CJSTVJC,more colorful pr
 shirt.val.01132,hard,18,0.5909,B002RL87FK,B000EGI19C,B00CJSTVJC,more colorful print and black and turquoise stripes,,,jifan,
 shirt.val.01132,hard,19,0.5878,B002RL87FK,B001KYUWM6,B00CJSTVJC,more colorful print and black and turquoise stripes,,,jifan,
 shirt.val.01132,hard,20,0.5873,B002RL87FK,B004LTA29K,B00CJSTVJC,more colorful print and black and turquoise stripes,,,jifan,
-shirt.val.01499,random,0,0.3253,B002PZHYQ6,B005OCHEJO,B00DHX3Y5U,Is more blue and wordy and is a blue T,KEEP,color,jifan,pre-label: Claude
-shirt.val.01499,hard,1,0.535,B002PZHYQ6,B00AES8W30,B00DHX3Y5U,Is more blue and wordy and is a blue T,KEEP,color,jifan,pre-label: Claude
+shirt.val.01499,random,0,0.3253,B002PZHYQ6,B005OCHEJO,B00DHX3Y5U,Is more blue and wordy and is a blue T,KEEP,color,jifan,
+shirt.val.01499,hard,1,0.535,B002PZHYQ6,B00AES8W30,B00DHX3Y5U,Is more blue and wordy and is a blue T,KEEP,color,jifan,
 shirt.val.01499,hard,2,0.5312,B002PZHYQ6,B005FS7LEK,B00DHX3Y5U,Is more blue and wordy and is a blue T,,,jifan,
 shirt.val.01499,hard,3,0.5302,B002PZHYQ6,B009L352FU,B00DHX3Y5U,Is more blue and wordy and is a blue T,,,jifan,
 shirt.val.01499,hard,4,0.5206,B002PZHYQ6,B00DHX4ECW,B00DHX3Y5U,Is more blue and wordy and is a blue T,,,jifan,
@@ -944,14 +944,14 @@ shirt.val.01499,hard,17,0.4978,B002PZHYQ6,B00DJAG0SY,B00DHX3Y5U,Is more blue and
 shirt.val.01499,hard,18,0.4961,B002PZHYQ6,B002PX6M16,B00DHX3Y5U,Is more blue and wordy and is a blue T,,,jifan,
 shirt.val.01499,hard,19,0.4946,B002PZHYQ6,B0084HR0Z4,B00DHX3Y5U,Is more blue and wordy and is a blue T,,,jifan,
 shirt.val.01499,hard,20,0.4943,B002PZHYQ6,B005TS25IS,B00DHX3Y5U,Is more blue and wordy and is a blue T,,,jifan,
-shirt.val.01836,random,0,0.2964,B00B71EDRC,B0012OHKBU,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,KEEP,sleeve/length,jifan,pre-label: Claude
-shirt.val.01836,hard,1,0.724,B00B71EDRC,B0046E1GEU,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01836,hard,2,0.7201,B00B71EDRC,B0082IXSM4,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01836,hard,3,0.68,B00B71EDRC,B005D73TBM,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01836,hard,4,0.6708,B00B71EDRC,B00GPOMWEW,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01836,hard,5,0.6691,B00B71EDRC,B00CE5HPPC,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01836,hard,6,0.6691,B00B71EDRC,B008YCXE86,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,DROP-valid,,jifan,pre-label: Claude
-shirt.val.01836,hard,7,0.6658,B00B71EDRC,B007W5155A,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,KEEP,color,jifan,pre-label: Claude
+shirt.val.01836,random,0,0.2964,B00B71EDRC,B0012OHKBU,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,BAD-QUERY,,jifan,"The description calls the shirt both blue and gray, so the intended color is ambiguous."
+shirt.val.01836,hard,1,0.724,B00B71EDRC,B0046E1GEU,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
+shirt.val.01836,hard,2,0.7201,B00B71EDRC,B0082IXSM4,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
+shirt.val.01836,hard,3,0.68,B00B71EDRC,B005D73TBM,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
+shirt.val.01836,hard,4,0.6708,B00B71EDRC,B00GPOMWEW,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
+shirt.val.01836,hard,5,0.6691,B00B71EDRC,B00CE5HPPC,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
+shirt.val.01836,hard,6,0.6691,B00B71EDRC,B008YCXE86,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
+shirt.val.01836,hard,7,0.6658,B00B71EDRC,B007W5155A,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
 shirt.val.01836,hard,8,0.6645,B00B71EDRC,B005HMOPPM,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
 shirt.val.01836,hard,9,0.6559,B00B71EDRC,B0006SCZPO,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
 shirt.val.01836,hard,10,0.6541,B00B71EDRC,B00FMR0PLA,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
@@ -965,8 +965,8 @@ shirt.val.01836,hard,17,0.644,B00B71EDRC,B00937ZLU0,B00DQ5PBSM,is a blue long sl
 shirt.val.01836,hard,18,0.6433,B00B71EDRC,B00A2HPEZ2,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
 shirt.val.01836,hard,19,0.6431,B00B71EDRC,B008LSEW7U,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
 shirt.val.01836,hard,20,0.6429,B00B71EDRC,B008AU8D6A,B00DQ5PBSM,is a blue long sleeved collar shirt and is a shirt and is gray,,,jifan,
-shirt.val.01895,random,0,0.1935,B001G0D1TA,B009QR9DT2,B008DXKT9S,is black with white writing and is black with white lettering,KEEP,graphic/text,jifan,pre-label: Claude
-shirt.val.01895,hard,1,0.5733,B001G0D1TA,B0065KQPK8,B008DXKT9S,is black with white writing and is black with white lettering,KEEP,color,jifan,pre-label: Claude
+shirt.val.01895,random,0,0.1935,B001G0D1TA,B009QR9DT2,B008DXKT9S,is black with white writing and is black with white lettering,KEEP,color,jifan,
+shirt.val.01895,hard,1,0.5733,B001G0D1TA,B0065KQPK8,B008DXKT9S,is black with white writing and is black with white lettering,KEEP,color,jifan,
 shirt.val.01895,hard,2,0.567,B001G0D1TA,B00BIQKAWS,B008DXKT9S,is black with white writing and is black with white lettering,,,jifan,
 shirt.val.01895,hard,3,0.5144,B001G0D1TA,B008GNPWNI,B008DXKT9S,is black with white writing and is black with white lettering,,,jifan,
 shirt.val.01895,hard,4,0.5141,B001G0D1TA,B000100IBA,B008DXKT9S,is black with white writing and is black with white lettering,,,jifan,
@@ -986,8 +986,8 @@ shirt.val.01895,hard,17,0.4733,B001G0D1TA,B00E4ADOHS,B008DXKT9S,is black with wh
 shirt.val.01895,hard,18,0.4724,B001G0D1TA,B00G6RXH5Q,B008DXKT9S,is black with white writing and is black with white lettering,,,jifan,
 shirt.val.01895,hard,19,0.4708,B001G0D1TA,B005L53RZO,B008DXKT9S,is black with white writing and is black with white lettering,,,jifan,
 shirt.val.01895,hard,20,0.4703,B001G0D1TA,B00C3GV00S,B008DXKT9S,is black with white writing and is black with white lettering,,,jifan,
-shirt.val.01901,random,0,,B00CACXSU0,B000YYTOE0,B005OJ9D32,is lighter and is gray,KEEP,color,jifan,"pre-label: Claude; orig random not a shirt (DROP-bad-image); redraw R3, R1-R2 not clear contradictions"
-shirt.val.01901,hard,1,0.527,B00CACXSU0,B00BFTUAXM,B005OJ9D32,is lighter and is gray,KEEP,color,jifan,pre-label: Claude
+shirt.val.01901,random,0,,B00CACXSU0,B000YYTOE0,B005OJ9D32,is lighter and is gray,KEEP,color,jifan,"orig random not a shirt (DROP-bad-image); redraw R3, R1-R2 not clear contradictions"
+shirt.val.01901,hard,1,0.527,B00CACXSU0,B00BFTUAXM,B005OJ9D32,is lighter and is gray,KEEP,color,jifan,
 shirt.val.01901,hard,2,0.5209,B00CACXSU0,B007JAU6B2,B005OJ9D32,is lighter and is gray,,,jifan,
 shirt.val.01901,hard,3,0.5092,B00CACXSU0,B000YINHA8,B005OJ9D32,is lighter and is gray,,,jifan,
 shirt.val.01901,hard,4,0.5061,B00CACXSU0,B007L4W30I,B005OJ9D32,is lighter and is gray,,,jifan,
@@ -1007,8 +1007,8 @@ shirt.val.01901,hard,17,0.458,B00CACXSU0,B00AES8W30,B005OJ9D32,is lighter and is
 shirt.val.01901,hard,18,0.4575,B00CACXSU0,B002QDXCJA,B005OJ9D32,is lighter and is gray,,,jifan,
 shirt.val.01901,hard,19,0.4565,B00CACXSU0,B0044ZS08Q,B005OJ9D32,is lighter and is gray,,,jifan,
 shirt.val.01901,hard,20,0.4559,B00CACXSU0,B003BSG9S0,B005OJ9D32,is lighter and is gray,,,jifan,
-shirt.val.01933,random,0,0.3317,B0042ZB3PA,B00FRLPT1W,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,KEEP,graphic/text,jifan,pre-label: Claude
-shirt.val.01933,hard,1,0.8509,B0042ZB3PA,B004I7EJJO,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,KEEP,graphic/text,jifan,pre-label: Claude
+shirt.val.01933,random,0,0.3317,B0042ZB3PA,B00FRLPT1W,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,KEEP,graphic/text,jifan,
+shirt.val.01933,hard,1,0.8509,B0042ZB3PA,B004I7EJJO,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,KEEP,graphic/text,jifan,
 shirt.val.01933,hard,2,0.6846,B0042ZB3PA,B00613EZ9M,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,,,jifan,
 shirt.val.01933,hard,3,0.6702,B0042ZB3PA,B003VWOSDO,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,,,jifan,
 shirt.val.01933,hard,4,0.6671,B0042ZB3PA,B008035C84,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,,,jifan,
@@ -1028,9 +1028,9 @@ shirt.val.01933,hard,17,0.564,B0042ZB3PA,B0044UJIQ4,B00479681K,The shirt is blac
 shirt.val.01933,hard,18,0.5581,B0042ZB3PA,B003QU19FG,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,,,jifan,
 shirt.val.01933,hard,19,0.5571,B0042ZB3PA,B00846S14O,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,,,jifan,
 shirt.val.01933,hard,20,0.5536,B0042ZB3PA,B009DNTRHM,B00479681K,The shirt is black with Mexico and the Mexican Flag and has a black collar on it,,,jifan,
-shirt.val.01942,random,0,0.1579,B004IWS9C2,B00F3KMWX0,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,KEEP,sleeve/length,jifan,pre-label: Claude
-shirt.val.01942,hard,1,0.6357,B004IWS9C2,B00960YZ3I,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,DROP-ambiguous,,jifan,pre-label: Claude
-shirt.val.01942,hard,2,0.6111,B004IWS9C2,B001KNQREY,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,KEEP,shape/fit,jifan,pre-label: Claude
+shirt.val.01942,random,0,0.1579,B004IWS9C2,B00F3KMWX0,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,KEEP,color,jifan,
+shirt.val.01942,hard,1,0.6357,B004IWS9C2,B00960YZ3I,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,KEEP,color,jifan,
+shirt.val.01942,hard,2,0.6111,B004IWS9C2,B001KNQREY,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,,,jifan,
 shirt.val.01942,hard,3,0.5664,B004IWS9C2,B0020OE1P4,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,,,jifan,
 shirt.val.01942,hard,4,0.5632,B004IWS9C2,B001J1T9HY,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,,,jifan,
 shirt.val.01942,hard,5,0.562,B004IWS9C2,B003PDND08,B00CTSW4B4,is a darker color and has long sleeves and is a grey hoodie,,,jifan,

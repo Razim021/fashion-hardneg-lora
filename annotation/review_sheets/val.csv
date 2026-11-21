@@ -1,9 +1,9 @@
 query_id,neg_type,rank,clip_sim,ref_image,candidate_image,target_image,request_text,label,contradiction_type,reviewer,notes
-shirt.train.00001,random,0,0.2896,B00AQJQ1P8,B00BEXZGRE,B000QF3RM2,is cream and large and is white with logo,KEEP,color,razim,pre-label: Claude
-shirt.train.00001,hard,1,0.7574,B00AQJQ1P8,B000QFCJGM,B000QF3RM2,is cream and large and is white with logo,DROP-valid,,razim,pre-label: Claude
-shirt.train.00001,hard,2,0.5108,B00AQJQ1P8,B005CEQXL4,B000QF3RM2,is cream and large and is white with logo,DROP-valid,,razim,pre-label: Claude
-shirt.train.00001,hard,3,0.5068,B00AQJQ1P8,B002PO203E,B000QF3RM2,is cream and large and is white with logo,DROP-valid,,razim,pre-label: Claude
-shirt.train.00001,hard,4,0.4955,B00AQJQ1P8,B004JHJRCC,B000QF3RM2,is cream and large and is white with logo,KEEP,color,razim,pre-label: Claude
+shirt.train.00001,random,0,0.2896,B00AQJQ1P8,B00BEXZGRE,B000QF3RM2,is cream and large and is white with logo,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.00001,hard,1,0.7574,B00AQJQ1P8,B000QFCJGM,B000QF3RM2,is cream and large and is white with logo,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00001,hard,2,0.5108,B00AQJQ1P8,B005CEQXL4,B000QF3RM2,is cream and large and is white with logo,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00001,hard,3,0.5068,B00AQJQ1P8,B002PO203E,B000QF3RM2,is cream and large and is white with logo,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00001,hard,4,0.4955,B00AQJQ1P8,B004JHJRCC,B000QF3RM2,is cream and large and is white with logo,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.00001,hard,5,0.4855,B00AQJQ1P8,B00DU1YGB0,B000QF3RM2,is cream and large and is white with logo,,,razim,
 shirt.train.00001,hard,6,0.4853,B00AQJQ1P8,B00A5LQS5U,B000QF3RM2,is cream and large and is white with logo,,,razim,
 shirt.train.00001,hard,7,0.4798,B00AQJQ1P8,B005TGG2P2,B000QF3RM2,is cream and large and is white with logo,,,razim,
@@ -20,11 +20,11 @@ shirt.train.00001,hard,17,0.4366,B00AQJQ1P8,B008GNPWNI,B000QF3RM2,is cream and l
 shirt.train.00001,hard,18,0.4365,B00AQJQ1P8,B002LOI0QY,B000QF3RM2,is cream and large and is white with logo,,,razim,
 shirt.train.00001,hard,19,0.4358,B00AQJQ1P8,B00AN9SQYA,B000QF3RM2,is cream and large and is white with logo,,,razim,
 shirt.train.00001,hard,20,0.435,B00AQJQ1P8,B00DT3LU2C,B000QF3RM2,is cream and large and is white with logo,,,razim,
-shirt.train.00034,random,0,0.2393,B001ADGBA4,B0037KKT1K,B00A3HVFXG,is more fitting and brighter in color and has a big design,KEEP,graphic/text,razim,pre-label: Claude
-shirt.train.00034,hard,1,0.6772,B001ADGBA4,B00361Z16S,B00A3HVFXG,is more fitting and brighter in color and has a big design,DROP-ambiguous,,razim,pre-label: Claude
-shirt.train.00034,hard,2,0.6664,B001ADGBA4,B004FTPY9O,B00A3HVFXG,is more fitting and brighter in color and has a big design,DROP-valid,,razim,pre-label: Claude
-shirt.train.00034,hard,3,0.663,B001ADGBA4,B007XT7OYG,B00A3HVFXG,is more fitting and brighter in color and has a big design,DROP-valid,,razim,pre-label: Claude
-shirt.train.00034,hard,4,0.6447,B001ADGBA4,B004W4ERRM,B00A3HVFXG,is more fitting and brighter in color and has a big design,KEEP,color,razim,pre-label: Claude
+shirt.train.00034,random,0,0.2393,B001ADGBA4,B0037KKT1K,B00A3HVFXG,is more fitting and brighter in color and has a big design,KEEP,graphic/text,razim,Claude suggestion confirmed by razim
+shirt.train.00034,hard,1,0.6772,B001ADGBA4,B00361Z16S,B00A3HVFXG,is more fitting and brighter in color and has a big design,DROP-ambiguous,,razim,Claude suggestion confirmed by razim
+shirt.train.00034,hard,2,0.6664,B001ADGBA4,B004FTPY9O,B00A3HVFXG,is more fitting and brighter in color and has a big design,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00034,hard,3,0.663,B001ADGBA4,B007XT7OYG,B00A3HVFXG,is more fitting and brighter in color and has a big design,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00034,hard,4,0.6447,B001ADGBA4,B004W4ERRM,B00A3HVFXG,is more fitting and brighter in color and has a big design,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.00034,hard,5,0.6445,B001ADGBA4,B0090YV46G,B00A3HVFXG,is more fitting and brighter in color and has a big design,,,razim,
 shirt.train.00034,hard,6,0.6389,B001ADGBA4,B008YDVAYK,B00A3HVFXG,is more fitting and brighter in color and has a big design,,,razim,
 shirt.train.00034,hard,7,0.6351,B001ADGBA4,B008GE8TUU,B00A3HVFXG,is more fitting and brighter in color and has a big design,,,razim,
@@ -41,12 +41,12 @@ shirt.train.00034,hard,17,0.6217,B001ADGBA4,B004VCXT2O,B00A3HVFXG,is more fittin
 shirt.train.00034,hard,18,0.6164,B001ADGBA4,B005TG0O6K,B00A3HVFXG,is more fitting and brighter in color and has a big design,,,razim,
 shirt.train.00034,hard,19,0.6152,B001ADGBA4,B0088N39PY,B00A3HVFXG,is more fitting and brighter in color and has a big design,,,razim,
 shirt.train.00034,hard,20,0.6146,B001ADGBA4,B003VWKIEW,B00A3HVFXG,is more fitting and brighter in color and has a big design,,,razim,
-shirt.train.00152,random,0,0.3457,B0018E6DY4,B004VT1HSK,B005MH5XJO,is more colorful and has a larger graphic and is lighter,KEEP,color,razim,pre-label: Claude
-shirt.train.00152,hard,1,0.8547,B0018E6DY4,B009WWTSUA,B005MH5XJO,is more colorful and has a larger graphic and is lighter,DROP-valid,,razim,pre-label: Claude
-shirt.train.00152,hard,2,0.7674,B0018E6DY4,B00DQELFQA,B005MH5XJO,is more colorful and has a larger graphic and is lighter,DROP-valid,,razim,pre-label: Claude
-shirt.train.00152,hard,3,0.6943,B0018E6DY4,B005JEIVNK,B005MH5XJO,is more colorful and has a larger graphic and is lighter,DROP-ambiguous,,razim,pre-label: Claude
-shirt.train.00152,hard,4,0.6839,B0018E6DY4,B0081BYKMO,B005MH5XJO,is more colorful and has a larger graphic and is lighter,DROP-valid,,razim,pre-label: Claude
-shirt.train.00152,hard,5,0.6797,B0018E6DY4,B007IQYHTE,B005MH5XJO,is more colorful and has a larger graphic and is lighter,KEEP,color,razim,pre-label: Claude
+shirt.train.00152,random,0,0.3457,B0018E6DY4,B004VT1HSK,B005MH5XJO,is more colorful and has a larger graphic and is lighter,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.00152,hard,1,0.8547,B0018E6DY4,B009WWTSUA,B005MH5XJO,is more colorful and has a larger graphic and is lighter,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00152,hard,2,0.7674,B0018E6DY4,B00DQELFQA,B005MH5XJO,is more colorful and has a larger graphic and is lighter,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00152,hard,3,0.6943,B0018E6DY4,B005JEIVNK,B005MH5XJO,is more colorful and has a larger graphic and is lighter,DROP-ambiguous,,razim,Claude suggestion confirmed by razim
+shirt.train.00152,hard,4,0.6839,B0018E6DY4,B0081BYKMO,B005MH5XJO,is more colorful and has a larger graphic and is lighter,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00152,hard,5,0.6797,B0018E6DY4,B007IQYHTE,B005MH5XJO,is more colorful and has a larger graphic and is lighter,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.00152,hard,6,0.6769,B0018E6DY4,B00AVMREMY,B005MH5XJO,is more colorful and has a larger graphic and is lighter,,,razim,
 shirt.train.00152,hard,7,0.6693,B0018E6DY4,B005L4WEMM,B005MH5XJO,is more colorful and has a larger graphic and is lighter,,,razim,
 shirt.train.00152,hard,8,0.6682,B0018E6DY4,B00CTHPD8Q,B005MH5XJO,is more colorful and has a larger graphic and is lighter,,,razim,
@@ -62,15 +62,15 @@ shirt.train.00152,hard,17,0.655,B0018E6DY4,B002O0LDK0,B005MH5XJO,is more colorfu
 shirt.train.00152,hard,18,0.652,B0018E6DY4,B001AYANYI,B005MH5XJO,is more colorful and has a larger graphic and is lighter,,,razim,
 shirt.train.00152,hard,19,0.6489,B0018E6DY4,B0089OQ7EM,B005MH5XJO,is more colorful and has a larger graphic and is lighter,,,razim,
 shirt.train.00152,hard,20,0.6476,B0018E6DY4,B00C2ZFBEG,B005MH5XJO,is more colorful and has a larger graphic and is lighter,,,razim,
-shirt.train.00596,random,0,0.3134,B00B7HWOI6,B002SXMDW0,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,KEEP,sleeve/length,razim,pre-label: Claude
-shirt.train.00596,hard,1,0.8794,B00B7HWOI6,B0053X7VZ6,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,pre-label: Claude
-shirt.train.00596,hard,2,0.8283,B00B7HWOI6,B004TQYOR6,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,pre-label: Claude
-shirt.train.00596,hard,3,0.8239,B00B7HWOI6,B009WUOZH8,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,pre-label: Claude
-shirt.train.00596,hard,4,0.8043,B00B7HWOI6,B00B7M2MO2,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,pre-label: Claude
-shirt.train.00596,hard,5,0.7923,B00B7HWOI6,B00CI83H20,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,pre-label: Claude
-shirt.train.00596,hard,6,0.785,B00B7HWOI6,B004Y3KAZY,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,pre-label: Claude
-shirt.train.00596,hard,7,0.7844,B00B7HWOI6,B008DVZG9S,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,pre-label: Claude
-shirt.train.00596,hard,8,0.7839,B00B7HWOI6,B00493XZ0G,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,KEEP,sleeve/length,razim,pre-label: Claude
+shirt.train.00596,random,0,0.3134,B00B7HWOI6,B002SXMDW0,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,KEEP,sleeve/length,razim,Claude suggestion confirmed by razim
+shirt.train.00596,hard,1,0.8794,B00B7HWOI6,B0053X7VZ6,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00596,hard,2,0.8283,B00B7HWOI6,B004TQYOR6,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00596,hard,3,0.8239,B00B7HWOI6,B009WUOZH8,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00596,hard,4,0.8043,B00B7HWOI6,B00B7M2MO2,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00596,hard,5,0.7923,B00B7HWOI6,B00CI83H20,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00596,hard,6,0.785,B00B7HWOI6,B004Y3KAZY,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00596,hard,7,0.7844,B00B7HWOI6,B008DVZG9S,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00596,hard,8,0.7839,B00B7HWOI6,B00493XZ0G,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,KEEP,sleeve/length,razim,Claude suggestion confirmed by razim
 shirt.train.00596,hard,9,0.7797,B00B7HWOI6,B008PDGXJ6,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,,,razim,
 shirt.train.00596,hard,10,0.7757,B00B7HWOI6,B00A8D1260,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,,,razim,
 shirt.train.00596,hard,11,0.7746,B00B7HWOI6,B00AOI4WAM,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,,,razim,
@@ -83,18 +83,18 @@ shirt.train.00596,hard,17,0.7573,B00B7HWOI6,B005DVF150,B003UD7LVA,has short slee
 shirt.train.00596,hard,18,0.7567,B00B7HWOI6,B007788YF6,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,,,razim,
 shirt.train.00596,hard,19,0.7558,B00B7HWOI6,B00A3001NI,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,,,razim,
 shirt.train.00596,hard,20,0.7553,B00B7HWOI6,B009E8CE7Q,B003UD7LVA,has short sleeved and collared shirt and has button ups and is more of a traditional short sleeve,,,razim,
-shirt.train.00911,random,0,,B007VYQV24,B009PFMF7C,B001V9LM3I,Is more simple and less wordy and is darker,KEEP,color,razim,pre-label: Claude; orig random ambiguous; redraw R2 (R1 ambiguous)
-shirt.train.00911,hard,1,0.7723,B007VYQV24,B0064BHGME,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,2,0.6409,B007VYQV24,B008BT8HRU,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,3,0.6366,B007VYQV24,B00C3GV00S,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,4,0.6365,B007VYQV24,B00EIR8QRA,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,5,0.6243,B007VYQV24,B000XKD0VS,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,6,0.6236,B007VYQV24,B004BF9OWK,B001V9LM3I,Is more simple and less wordy and is darker,DROP-ambiguous,,razim,pre-label: Claude
-shirt.train.00911,hard,7,0.6229,B007VYQV24,B005GFK1VW,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,8,0.6218,B007VYQV24,B00AE1GTRS,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,9,0.6201,B007VYQV24,B008D8R4NC,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,10,0.6025,B007VYQV24,B0009GB9NW,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,pre-label: Claude
-shirt.train.00911,hard,11,0.6012,B007VYQV24,B002AB0ZHU,B001V9LM3I,Is more simple and less wordy and is darker,KEEP,color,razim,pre-label: Claude
+shirt.train.00911,random,0,,B007VYQV24,B009PFMF7C,B001V9LM3I,Is more simple and less wordy and is darker,KEEP,color,razim,Claude suggestion confirmed by razim; orig random ambiguous; redraw R2 (R1 ambiguous)
+shirt.train.00911,hard,1,0.7723,B007VYQV24,B0064BHGME,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,2,0.6409,B007VYQV24,B008BT8HRU,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,3,0.6366,B007VYQV24,B00C3GV00S,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,4,0.6365,B007VYQV24,B00EIR8QRA,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,5,0.6243,B007VYQV24,B000XKD0VS,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,6,0.6236,B007VYQV24,B004BF9OWK,B001V9LM3I,Is more simple and less wordy and is darker,DROP-ambiguous,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,7,0.6229,B007VYQV24,B005GFK1VW,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,8,0.6218,B007VYQV24,B00AE1GTRS,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,9,0.6201,B007VYQV24,B008D8R4NC,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,10,0.6025,B007VYQV24,B0009GB9NW,B001V9LM3I,Is more simple and less wordy and is darker,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00911,hard,11,0.6012,B007VYQV24,B002AB0ZHU,B001V9LM3I,Is more simple and less wordy and is darker,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.00911,hard,12,0.6007,B007VYQV24,B006LIFZ1Y,B001V9LM3I,Is more simple and less wordy and is darker,,,razim,
 shirt.train.00911,hard,13,0.5994,B007VYQV24,B003TI2IQY,B001V9LM3I,Is more simple and less wordy and is darker,,,razim,
 shirt.train.00911,hard,14,0.5978,B007VYQV24,B00AN9SQYA,B001V9LM3I,Is more simple and less wordy and is darker,,,razim,
@@ -104,18 +104,18 @@ shirt.train.00911,hard,17,0.5923,B007VYQV24,B005CDB0HW,B001V9LM3I,Is more simple
 shirt.train.00911,hard,18,0.5893,B007VYQV24,B007R5LU5K,B001V9LM3I,Is more simple and less wordy and is darker,,,razim,
 shirt.train.00911,hard,19,0.5893,B007VYQV24,B009ESQ2UG,B001V9LM3I,Is more simple and less wordy and is darker,,,razim,
 shirt.train.00911,hard,20,0.5893,B007VYQV24,B000M0JKZY,B001V9LM3I,Is more simple and less wordy and is darker,,,razim,
-shirt.train.00969,random,0,0.3373,B000FCAUDU,B00354MXJY,B009NIQHFM,has more stripes and has horizontal stripes,KEEP,pattern,razim,pre-label: Claude
-shirt.train.00969,hard,1,0.7859,B000FCAUDU,B0076IW58O,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,2,0.7777,B000FCAUDU,B009XEUM9I,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,3,0.7747,B000FCAUDU,B00AASO2OM,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,4,0.7625,B000FCAUDU,B004IPQRD2,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,5,0.7506,B000FCAUDU,B006BM8RC4,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,6,0.749,B000FCAUDU,B006ZU9W30,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,7,0.7465,B000FCAUDU,B00B59OJPC,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,8,0.7456,B000FCAUDU,B009LH9J0K,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,9,0.7397,B000FCAUDU,B00AAVMMU0,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,10,0.7395,B000FCAUDU,B00BEDU8T0,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,pre-label: Claude
-shirt.train.00969,hard,11,0.7377,B000FCAUDU,B00BF6LB6U,B009NIQHFM,has more stripes and has horizontal stripes,KEEP,pattern,razim,pre-label: Claude
+shirt.train.00969,random,0,0.3373,B000FCAUDU,B00354MXJY,B009NIQHFM,has more stripes and has horizontal stripes,KEEP,pattern,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,1,0.7859,B000FCAUDU,B0076IW58O,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,2,0.7777,B000FCAUDU,B009XEUM9I,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,3,0.7747,B000FCAUDU,B00AASO2OM,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,4,0.7625,B000FCAUDU,B004IPQRD2,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,5,0.7506,B000FCAUDU,B006BM8RC4,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,6,0.749,B000FCAUDU,B006ZU9W30,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,7,0.7465,B000FCAUDU,B00B59OJPC,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,8,0.7456,B000FCAUDU,B009LH9J0K,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,9,0.7397,B000FCAUDU,B00AAVMMU0,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,10,0.7395,B000FCAUDU,B00BEDU8T0,B009NIQHFM,has more stripes and has horizontal stripes,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.00969,hard,11,0.7377,B000FCAUDU,B00BF6LB6U,B009NIQHFM,has more stripes and has horizontal stripes,KEEP,pattern,razim,Claude suggestion confirmed by razim
 shirt.train.00969,hard,12,0.7363,B000FCAUDU,B00AQOHHA6,B009NIQHFM,has more stripes and has horizontal stripes,,,razim,
 shirt.train.00969,hard,13,0.7352,B000FCAUDU,B007I0G978,B009NIQHFM,has more stripes and has horizontal stripes,,,razim,
 shirt.train.00969,hard,14,0.7318,B000FCAUDU,B005FSPIQS,B009NIQHFM,has more stripes and has horizontal stripes,,,razim,
@@ -125,8 +125,8 @@ shirt.train.00969,hard,17,0.7218,B000FCAUDU,B0068NMPPG,B009NIQHFM,has more strip
 shirt.train.00969,hard,18,0.7217,B000FCAUDU,B007R1HKS0,B009NIQHFM,has more stripes and has horizontal stripes,,,razim,
 shirt.train.00969,hard,19,0.7185,B000FCAUDU,B00B6Z8PLY,B009NIQHFM,has more stripes and has horizontal stripes,,,razim,
 shirt.train.00969,hard,20,0.7176,B000FCAUDU,B00B2IAHE8,B009NIQHFM,has more stripes and has horizontal stripes,,,razim,
-shirt.train.01162,random,0,0.3347,B00C6Q6KLO,B00FM80U0A,B005DPEUZI,is solid brown and is lighter brown,KEEP,color,razim,pre-label: Claude
-shirt.train.01162,hard,1,0.866,B00C6Q6KLO,B008H2FZ8K,B005DPEUZI,is solid brown and is lighter brown,KEEP,color,razim,pre-label: Claude
+shirt.train.01162,random,0,0.3347,B00C6Q6KLO,B00FM80U0A,B005DPEUZI,is solid brown and is lighter brown,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.01162,hard,1,0.866,B00C6Q6KLO,B008H2FZ8K,B005DPEUZI,is solid brown and is lighter brown,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.01162,hard,2,0.8491,B00C6Q6KLO,B007GOP8IM,B005DPEUZI,is solid brown and is lighter brown,,,razim,
 shirt.train.01162,hard,3,0.848,B00C6Q6KLO,B008J83O62,B005DPEUZI,is solid brown and is lighter brown,,,razim,
 shirt.train.01162,hard,4,0.8447,B00C6Q6KLO,B008YV1XI0,B005DPEUZI,is solid brown and is lighter brown,,,razim,
@@ -146,19 +146,19 @@ shirt.train.01162,hard,17,0.8193,B00C6Q6KLO,B004IPQRD2,B005DPEUZI,is solid brown
 shirt.train.01162,hard,18,0.8178,B00C6Q6KLO,B007Y4P08W,B005DPEUZI,is solid brown and is lighter brown,,,razim,
 shirt.train.01162,hard,19,0.8108,B00C6Q6KLO,B004IWS9C2,B005DPEUZI,is solid brown and is lighter brown,,,razim,
 shirt.train.01162,hard,20,0.8094,B00C6Q6KLO,B006MJ8TA6,B005DPEUZI,is solid brown and is lighter brown,,,razim,
-shirt.train.01320,random,0,0.4865,B0085437Z8,B006KXZ01U,B008542UFG,has longer sleeves and is not button down,KEEP,sleeve/length,razim,pre-label: Claude
-shirt.train.01320,hard,1,0.8121,B0085437Z8,B007HTD9V4,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,2,0.8079,B0085437Z8,B00BIG0IU2,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,3,0.8004,B0085437Z8,B005919JUM,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,4,0.798,B0085437Z8,B008QU0HJ0,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,5,0.7976,B0085437Z8,B0058XU98M,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,6,0.7961,B0085437Z8,B009E9J5HC,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,7,0.7788,B0085437Z8,B009VE8GTI,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,8,0.7575,B0085437Z8,B00A2HPILW,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,9,0.7572,B0085437Z8,B0052OS68C,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,10,0.7566,B0085437Z8,B0000ANEC9,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,11,0.7539,B0085437Z8,B0055WZWNS,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,pre-label: Claude
-shirt.train.01320,hard,12,0.7525,B0085437Z8,B0047BJNJW,B008542UFG,has longer sleeves and is not button down,KEEP,sleeve/length,razim,pre-label: Claude
+shirt.train.01320,random,0,0.4865,B0085437Z8,B006KXZ01U,B008542UFG,has longer sleeves and is not button down,KEEP,sleeve/length,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,1,0.8121,B0085437Z8,B007HTD9V4,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,2,0.8079,B0085437Z8,B00BIG0IU2,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,3,0.8004,B0085437Z8,B005919JUM,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,4,0.798,B0085437Z8,B008QU0HJ0,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,5,0.7976,B0085437Z8,B0058XU98M,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,6,0.7961,B0085437Z8,B009E9J5HC,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,7,0.7788,B0085437Z8,B009VE8GTI,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,8,0.7575,B0085437Z8,B00A2HPILW,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,9,0.7572,B0085437Z8,B0052OS68C,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,10,0.7566,B0085437Z8,B0000ANEC9,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,11,0.7539,B0085437Z8,B0055WZWNS,B008542UFG,has longer sleeves and is not button down,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01320,hard,12,0.7525,B0085437Z8,B0047BJNJW,B008542UFG,has longer sleeves and is not button down,KEEP,sleeve/length,razim,Claude suggestion confirmed by razim
 shirt.train.01320,hard,13,0.7519,B0085437Z8,B00B5D1NB6,B008542UFG,has longer sleeves and is not button down,,,razim,
 shirt.train.01320,hard,14,0.7516,B0085437Z8,B007NG8RGI,B008542UFG,has longer sleeves and is not button down,,,razim,
 shirt.train.01320,hard,15,0.7513,B0085437Z8,B0044BCR2U,B008542UFG,has longer sleeves and is not button down,,,razim,
@@ -167,8 +167,8 @@ shirt.train.01320,hard,17,0.7497,B0085437Z8,B007POGXSC,B008542UFG,has longer sle
 shirt.train.01320,hard,18,0.7455,B0085437Z8,B008PBHI8S,B008542UFG,has longer sleeves and is not button down,,,razim,
 shirt.train.01320,hard,19,0.7454,B0085437Z8,B00AK43HQA,B008542UFG,has longer sleeves and is not button down,,,razim,
 shirt.train.01320,hard,20,0.7397,B0085437Z8,B007IW98DI,B008542UFG,has longer sleeves and is not button down,,,razim,
-shirt.train.01549,random,0,0.3242,B005OAYK2A,B00DUW3YW6,B000TQUP4G,is more grey than blue and is longer,KEEP,color,razim,pre-label: Claude
-shirt.train.01549,hard,1,0.8437,B005OAYK2A,B000LSOQ9W,B000TQUP4G,is more grey than blue and is longer,KEEP,color,razim,pre-label: Claude
+shirt.train.01549,random,0,0.3242,B005OAYK2A,B00DUW3YW6,B000TQUP4G,is more grey than blue and is longer,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.01549,hard,1,0.8437,B005OAYK2A,B000LSOQ9W,B000TQUP4G,is more grey than blue and is longer,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.01549,hard,2,0.837,B005OAYK2A,B006RDR6RE,B000TQUP4G,is more grey than blue and is longer,,,razim,
 shirt.train.01549,hard,3,0.8224,B005OAYK2A,B004W3WKWW,B000TQUP4G,is more grey than blue and is longer,,,razim,
 shirt.train.01549,hard,4,0.8221,B005OAYK2A,B0009MDF9W,B000TQUP4G,is more grey than blue and is longer,,,razim,
@@ -188,11 +188,11 @@ shirt.train.01549,hard,17,0.772,B005OAYK2A,B004GNGBUU,B000TQUP4G,is more grey th
 shirt.train.01549,hard,18,0.7686,B005OAYK2A,B004JMZFS2,B000TQUP4G,is more grey than blue and is longer,,,razim,
 shirt.train.01549,hard,19,0.7678,B005OAYK2A,B008FX83XK,B000TQUP4G,is more grey than blue and is longer,,,razim,
 shirt.train.01549,hard,20,0.7648,B005OAYK2A,B008LJWFFK,B000TQUP4G,is more grey than blue and is longer,,,razim,
-shirt.train.01611,random,0,0.4338,B004IYT3DE,B0042CVBG4,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,KEEP,color,razim,pre-label: Claude
-shirt.train.01611,hard,1,0.6465,B004IYT3DE,B00DGB9W5E,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,DROP-valid,,razim,pre-label: Claude
-shirt.train.01611,hard,2,0.6021,B004IYT3DE,B00479681K,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,DROP-valid,,razim,pre-label: Claude
-shirt.train.01611,hard,3,0.5766,B004IYT3DE,B0042U24RQ,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,DROP-valid,,razim,pre-label: Claude
-shirt.train.01611,hard,4,0.5687,B004IYT3DE,B009L98KXA,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,KEEP,color,razim,pre-label: Claude
+shirt.train.01611,random,0,0.4338,B004IYT3DE,B0042CVBG4,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.01611,hard,1,0.6465,B004IYT3DE,B00DGB9W5E,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01611,hard,2,0.6021,B004IYT3DE,B00479681K,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01611,hard,3,0.5766,B004IYT3DE,B0042U24RQ,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01611,hard,4,0.5687,B004IYT3DE,B009L98KXA,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.01611,hard,5,0.5677,B004IYT3DE,B005AKM6G6,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,,,razim,
 shirt.train.01611,hard,6,0.5651,B004IYT3DE,B002M4PIOK,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,,,razim,
 shirt.train.01611,hard,7,0.5609,B004IYT3DE,B003TI2IQY,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,,,razim,
@@ -209,8 +209,8 @@ shirt.train.01611,hard,17,0.5405,B004IYT3DE,B00B77WCCO,B00EJVMPS6,Is more logo a
 shirt.train.01611,hard,18,0.5404,B004IYT3DE,B000LR0U70,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,,,razim,
 shirt.train.01611,hard,19,0.5403,B004IYT3DE,B0063HKNKQ,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,,,razim,
 shirt.train.01611,hard,20,0.5385,B004IYT3DE,B009DNTRHM,B00EJVMPS6,Is more logo and colorful and has no collar and is darker coloured,,,razim,
-shirt.train.01637,random,0,0.2041,B000IZ5890,B001IT0BKG,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,KEEP,color,razim,pre-label: Claude
-shirt.train.01637,hard,1,0.544,B000IZ5890,B00AAV863W,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,KEEP,graphic/text,razim,pre-label: Claude
+shirt.train.01637,random,0,0.2041,B000IZ5890,B001IT0BKG,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.01637,hard,1,0.544,B000IZ5890,B00AAV863W,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,KEEP,graphic/text,razim,Claude suggestion confirmed by razim
 shirt.train.01637,hard,2,0.5439,B000IZ5890,B007JAU6B2,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,,,razim,
 shirt.train.01637,hard,3,0.5427,B000IZ5890,B00B4M7HJU,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,,,razim,
 shirt.train.01637,hard,4,0.5346,B000IZ5890,B0074TV0Y0,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,,,razim,
@@ -230,9 +230,9 @@ shirt.train.01637,hard,17,0.5006,B000IZ5890,B009DPGIS6,B000YINHA8,is grey and ha
 shirt.train.01637,hard,18,0.4999,B000IZ5890,B0099RQYTQ,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,,,razim,
 shirt.train.01637,hard,19,0.4997,B000IZ5890,B002AB0ZHU,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,,,razim,
 shirt.train.01637,hard,20,0.4994,B000IZ5890,B00478OEVC,B000YINHA8,is grey and has less bold graphics and is lighter and stylis,,,razim,
-shirt.train.01790,random,0,0.3024,B00GPOMWEW,B004VQQ7F6,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,KEEP,other,razim,pre-label: Claude
-shirt.train.01790,hard,1,0.8117,B00GPOMWEW,B000YHKZKY,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,DROP-valid,,razim,pre-label: Claude
-shirt.train.01790,hard,2,0.7808,B00GPOMWEW,B0006SCZWW,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,KEEP,sleeve/length,razim,pre-label: Claude
+shirt.train.01790,random,0,0.3024,B00GPOMWEW,B004VQQ7F6,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,KEEP,other,razim,Claude suggestion confirmed by razim
+shirt.train.01790,hard,1,0.8117,B00GPOMWEW,B000YHKZKY,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,DROP-valid,,razim,Claude suggestion confirmed by razim
+shirt.train.01790,hard,2,0.7808,B00GPOMWEW,B0006SCZWW,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,KEEP,sleeve/length,razim,Claude suggestion confirmed by razim
 shirt.train.01790,hard,3,0.7683,B00GPOMWEW,B002GP4H4C,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,,,razim,
 shirt.train.01790,hard,4,0.7631,B00GPOMWEW,B002KGFPV6,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,,,razim,
 shirt.train.01790,hard,5,0.7604,B00GPOMWEW,B0037OLSW0,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,,,razim,
@@ -251,8 +251,8 @@ shirt.train.01790,hard,17,0.7115,B00GPOMWEW,B000VCWJU6,B00143RNKM,has shorter sl
 shirt.train.01790,hard,18,0.709,B00GPOMWEW,B0037KPXMK,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,,,razim,
 shirt.train.01790,hard,19,0.7086,B00GPOMWEW,B00BTJJVPQ,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,,,razim,
 shirt.train.01790,hard,20,0.7079,B00GPOMWEW,B003QCEHD0,B00143RNKM,has shorter sleeves and It has just one pocket and short sleeve,,,razim,
-shirt.train.01939,random,0,0.3675,B000X98INE,B0010WHOXS,B0040U8I1Y,its just balck t shirt with red print on it and black with red,KEEP,graphic/text,razim,pre-label: Claude
-shirt.train.01939,hard,1,0.7204,B000X98INE,B007X2DKWI,B0040U8I1Y,its just balck t shirt with red print on it and black with red,KEEP,color,razim,pre-label: Claude
+shirt.train.01939,random,0,0.3675,B000X98INE,B0010WHOXS,B0040U8I1Y,its just balck t shirt with red print on it and black with red,KEEP,graphic/text,razim,Claude suggestion confirmed by razim
+shirt.train.01939,hard,1,0.7204,B000X98INE,B007X2DKWI,B0040U8I1Y,its just balck t shirt with red print on it and black with red,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.01939,hard,2,0.7201,B000X98INE,B006ZHFTGW,B0040U8I1Y,its just balck t shirt with red print on it and black with red,,,razim,
 shirt.train.01939,hard,3,0.7119,B000X98INE,B00945QZJM,B0040U8I1Y,its just balck t shirt with red print on it and black with red,,,razim,
 shirt.train.01939,hard,4,0.7101,B000X98INE,B00A3BO3B8,B0040U8I1Y,its just balck t shirt with red print on it and black with red,,,razim,
@@ -272,8 +272,8 @@ shirt.train.01939,hard,17,0.6772,B000X98INE,B00BWCMOOA,B0040U8I1Y,its just balck
 shirt.train.01939,hard,18,0.6768,B000X98INE,B007JFEYHE,B0040U8I1Y,its just balck t shirt with red print on it and black with red,,,razim,
 shirt.train.01939,hard,19,0.6743,B000X98INE,B001U897CS,B0040U8I1Y,its just balck t shirt with red print on it and black with red,,,razim,
 shirt.train.01939,hard,20,0.6724,B000X98INE,B00BFX22AC,B0040U8I1Y,its just balck t shirt with red print on it and black with red,,,razim,
-shirt.train.01976,random,0,0.3906,B00A6AUKPE,B00ABDR9PK,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,KEEP,color,razim,pre-label: Claude
-shirt.train.01976,hard,1,0.7315,B00A6AUKPE,B001VSQI8S,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,KEEP,graphic/text,razim,pre-label: Claude
+shirt.train.01976,random,0,0.3906,B00A6AUKPE,B00ABDR9PK,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.01976,hard,1,0.7315,B00A6AUKPE,B001VSQI8S,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,KEEP,graphic/text,razim,Claude suggestion confirmed by razim
 shirt.train.01976,hard,2,0.7114,B00A6AUKPE,B0087J4QW4,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,,,razim,
 shirt.train.01976,hard,3,0.7078,B00A6AUKPE,B00DU1YGB0,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,,,razim,
 shirt.train.01976,hard,4,0.7014,B00A6AUKPE,B002LMRE8Q,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,,,razim,
@@ -293,8 +293,8 @@ shirt.train.01976,hard,17,0.6703,B00A6AUKPE,B0071N16M0,B003YU1RX2,is blue and di
 shirt.train.01976,hard,18,0.67,B00A6AUKPE,B000XKD0VS,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,,,razim,
 shirt.train.01976,hard,19,0.6667,B00A6AUKPE,B003DI8RDI,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,,,razim,
 shirt.train.01976,hard,20,0.6643,B00A6AUKPE,B009Z3XVPE,B003YU1RX2,is blue and different graffic and is blue with homer simpson hilarious,,,razim,
-shirt.train.01993,random,0,0.4064,B00EOVW8II,B006V4JNO8,B002IFBV1C,is white with animated cats and has cute kittens and lettering,KEEP,color,razim,pre-label: Claude
-shirt.train.01993,hard,1,0.5519,B00EOVW8II,B00DU1YGB0,B002IFBV1C,is white with animated cats and has cute kittens and lettering,KEEP,graphic/text,razim,pre-label: Claude
+shirt.train.01993,random,0,0.4064,B00EOVW8II,B006V4JNO8,B002IFBV1C,is white with animated cats and has cute kittens and lettering,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.01993,hard,1,0.5519,B00EOVW8II,B00DU1YGB0,B002IFBV1C,is white with animated cats and has cute kittens and lettering,KEEP,graphic/text,razim,Claude suggestion confirmed by razim
 shirt.train.01993,hard,2,0.5427,B00EOVW8II,B002ISRU4G,B002IFBV1C,is white with animated cats and has cute kittens and lettering,,,razim,
 shirt.train.01993,hard,3,0.5283,B00EOVW8II,B00DT3LU2C,B002IFBV1C,is white with animated cats and has cute kittens and lettering,,,razim,
 shirt.train.01993,hard,4,0.5138,B00EOVW8II,B00B7QEM6Y,B002IFBV1C,is white with animated cats and has cute kittens and lettering,,,razim,
@@ -314,8 +314,8 @@ shirt.train.01993,hard,17,0.4949,B00EOVW8II,B00C3AD3WM,B002IFBV1C,is white with 
 shirt.train.01993,hard,18,0.4945,B00EOVW8II,B007GZ9MJC,B002IFBV1C,is white with animated cats and has cute kittens and lettering,,,razim,
 shirt.train.01993,hard,19,0.493,B00EOVW8II,B000OT9CDI,B002IFBV1C,is white with animated cats and has cute kittens and lettering,,,razim,
 shirt.train.01993,hard,20,0.4921,B00EOVW8II,B003VRUG3K,B002IFBV1C,is white with animated cats and has cute kittens and lettering,,,razim,
-shirt.train.02161,random,0,0.3449,B004U325SI,B000EOVELG,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,KEEP,pattern,razim,pre-label: Claude
-shirt.train.02161,hard,1,0.6711,B004U325SI,B001L2SFB2,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,KEEP,color,razim,pre-label: Claude
+shirt.train.02161,random,0,0.3449,B004U325SI,B000EOVELG,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,KEEP,pattern,razim,Claude suggestion confirmed by razim
+shirt.train.02161,hard,1,0.6711,B004U325SI,B001L2SFB2,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.02161,hard,2,0.6699,B004U325SI,B00FQN7LXK,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,,,razim,
 shirt.train.02161,hard,3,0.6682,B004U325SI,B00501ATAA,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,,,razim,
 shirt.train.02161,hard,4,0.6626,B004U325SI,B001WAL3Q2,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,,,razim,
@@ -335,9 +335,9 @@ shirt.train.02161,hard,17,0.6314,B004U325SI,B007PY6E40,B007ZTGDAK,has short slee
 shirt.train.02161,hard,18,0.6294,B004U325SI,B00164GQDY,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,,,razim,
 shirt.train.02161,hard,19,0.6282,B004U325SI,B006VWVDCA,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,,,razim,
 shirt.train.02161,hard,20,0.6264,B004U325SI,B0086Y0A8O,B007ZTGDAK,has short sleeves with a colorful image and is soft black with yellow graphic,,,razim,
-shirt.train.02225,random,0,0.2136,B00206DGH6,B001LF6P3O,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,KEEP,color,razim,pre-label: Claude
-shirt.train.02225,hard,1,0.5291,B00206DGH6,B003JOL8GO,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,DROP-ambiguous,,razim,pre-label: Claude
-shirt.train.02225,hard,2,0.5229,B00206DGH6,B00BFI02HC,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,KEEP,color,razim,pre-label: Claude
+shirt.train.02225,random,0,0.2136,B00206DGH6,B001LF6P3O,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,KEEP,color,razim,Claude suggestion confirmed by razim
+shirt.train.02225,hard,1,0.5291,B00206DGH6,B003JOL8GO,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,DROP-ambiguous,,razim,Claude suggestion confirmed by razim
+shirt.train.02225,hard,2,0.5229,B00206DGH6,B00BFI02HC,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,KEEP,color,razim,Claude suggestion confirmed by razim
 shirt.train.02225,hard,3,0.5213,B00206DGH6,B009R4F0UU,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,,,razim,
 shirt.train.02225,hard,4,0.5171,B00206DGH6,B009M7HYWO,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,,,razim,
 shirt.train.02225,hard,5,0.5058,B00206DGH6,B0096T97J6,B0076CKQ1S,is black with red and white logo and is darker and has a number on the back,,,razim,

@@ -1,0 +1,26 @@
+{
+  "val": {
+    "input_queries": 50,
+    "usable_queries": 46,
+    "n_examples": 138,
+    "dropped_queries": {
+      "bad_query": 3,
+      "no_hard_keep": 1
+    },
+    "unverified_negatives": 0,
+    "unverified_exclusion_decisions": 0,
+    "prelabel_exclusion_decisions": 0,
+    "unverified_exclusions": [],
+    "verification_policy": "Every nonblank decision affecting inclusion or exclusion requires an explicit verified/reviewed flag if present, otherwise a named reviewer and rubric decision without a pre-label marker. Hard selection also requires its full preceding review prefix. Preliminary runs audit unverified exclusion decisions separately from retained unverified negatives.",
+    "hard_contradiction_types": {
+      "color": 29,
+      "sleeve/length": 7,
+      "pattern": 6,
+      "graphic/text": 4
+    },
+    "source_csv": "annotation/review_sheets/val.csv",
+    "source_sha256": "cdc7bf1899bd92d2d22b0d6643831bec4e18a0ad91e8cbf5bbd9fd82f995796f",
+    "review_overlays": [],
+    "allow_unverified": false
+  }
+}

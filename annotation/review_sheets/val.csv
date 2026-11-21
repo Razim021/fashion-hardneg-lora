@@ -482,7 +482,7 @@ shirt.train.04148,hard,17,0.5981,B006OCU36O,B004ZIV5LG,B00C17GBEO,is white with 
 shirt.train.04148,hard,18,0.5977,B006OCU36O,B007TXNW9M,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
 shirt.train.04148,hard,19,0.5975,B006OCU36O,B00805CWFS,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
 shirt.train.04148,hard,20,0.5956,B006OCU36O,B009VBXE8O,B00C17GBEO,is white with a square design and is white colored with a different graphic,,,zhiyuan,
-shirt.train.04468,random,0,,B0065KQ5RQ,B004B57ZE4,B008VIELZS,Is more charcoal and colorful and is more colorful,KEEP,graphic/text,zhiyuan,pre-label: Claude; orig random ambiguous; redraw R1
+shirt.train.04468,random,0,,B0065KQ5RQ,B004B57ZE4,B008VIELZS,Is more charcoal and colorful and is more colorful,KEEP,color,zhiyuan,orig random ambiguous; redraw R1. The solid black top lacks the requested added color.
 shirt.train.04468,hard,1,0.6553,B0065KQ5RQ,B004K0N7PQ,B008VIELZS,Is more charcoal and colorful and is more colorful,DROP-valid,,zhiyuan,Dark shirt with a blue graphic may satisfy a broad reading of darker/charcoal and more colorful.
 shirt.train.04468,hard,2,0.6302,B0065KQ5RQ,B00BTHQ1XI,B008VIELZS,Is more charcoal and colorful and is more colorful,DROP-valid,,zhiyuan,Dark charcoal shirt with multicolored DOOM lettering satisfies the requested darker/colorful appearance.
 shirt.train.04468,hard,3,0.5694,B0065KQ5RQ,B005E8PKCG,B008VIELZS,Is more charcoal and colorful and is more colorful,KEEP,pattern,zhiyuan,"The graphic is monochrome white on black, rather than more colorful."
@@ -524,7 +524,7 @@ shirt.train.04765,hard,17,0.6701,B009L33NLU,B007X2DKWI,B00251GL3M,is gray with b
 shirt.train.04765,hard,18,0.6614,B009L33NLU,B001KYUWM6,B00251GL3M,is gray with black designs and is gray with black logo,,,zhiyuan,
 shirt.train.04765,hard,19,0.6596,B009L33NLU,B00DBXL50C,B00251GL3M,is gray with black designs and is gray with black logo,,,zhiyuan,
 shirt.train.04765,hard,20,0.6591,B009L33NLU,B007GYHL78,B00251GL3M,is gray with black designs and is gray with black logo,,,zhiyuan,
-shirt.train.04851,random,0,,B007VYO75W,B004HX87VA,B00333XGDY,has long sleeves and has long sleeves,KEEP,sleeve/length,zhiyuan,pre-label: Claude; orig random fit the request; redraw R1
+shirt.train.04851,random,0,,B007VYO75W,B004HX87VA,B00333XGDY,has long sleeves and has long sleeves,KEEP,sleeve/length,zhiyuan,orig random fit the request; redraw R1. The candidate has short sleeves and the request calls for long sleeves.
 shirt.train.04851,hard,1,0.7055,B007VYO75W,B0098GDTFU,B00333XGDY,has long sleeves and has long sleeves,DROP-valid,,zhiyuan,The candidate has long sleeves and satisfies the stated request.
 shirt.train.04851,hard,2,0.6678,B007VYO75W,B00FISJ186,B00333XGDY,has long sleeves and has long sleeves,KEEP,sleeve/length,zhiyuan,"The candidate has short sleeves, contrary to the requested long sleeves."
 shirt.train.04851,hard,3,0.6614,B007VYO75W,B002UD5V6S,B00333XGDY,has long sleeves and has long sleeves,,,zhiyuan,

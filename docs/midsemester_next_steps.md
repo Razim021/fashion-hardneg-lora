@@ -1,0 +1,7 @@
+## Next Steps
+
+We will test whether hard negatives improve garment matching at a fixed training budget. Conditions B and C will fine-tune Qwen2.5-VL-3B-Instruct on the same reviewed FashionIQ shirt queries, with one positive and one negative per query. B will use random negatives from the shirt category. C will replace half of those negatives with reviewed CLIP hard negatives. Each example will contain a reference image, a candidate image, and the requested change. The loss will supervise the Yes or No answer and its end token.
+
+The two-image pilot ran on one NVIDIA H200 in the `scavenger-h200` partition. With eight queries and five optimizer updates per condition, both runs peaked at 8.65 GiB of reserved GPU memory. B averaged 5.18 seconds per optimizer update, and C averaged 4.66 seconds. For the full runs, we plan to use BF16, batch size 1, 16 gradient accumulation steps, gradient checkpointing, and AdamW with a learning rate of `2e-4` for two epochs. We will cap each image at 200,704 pixels and apply LoRA to the language attention projections with rank 16, alpha 32, and dropout 0.05. The vision encoder and visual merger will stay frozen.
+
+After the midsemester report and the train and validation reviews, we will train the paired B and C runs with seed 0, followed by seeds 1 and 2 as GPU time permits. We will calibrate a separate threshold for each model by maximizing macro-F1 on the reviewed validation set. On the locked test set, we will compare the conditions with baseline A using macro-F1 and false-positive rates on random and hard negatives.

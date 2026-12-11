@@ -168,3 +168,80 @@ def query_bootstrap_ci(
             for name, measurements in sorted(values.items())
         },
     }
+
+
+def paired_bootstrap_diff(
+    rows_base: Iterable[dict],
+    rows_new: Iterable[dict],
+    threshold_base: float,
+    threshold_new: float,
+    samples: int = 1000,
+    seed: int = 0,
+) -> dict:
+    """CI for (new - base) on the SAME examples, resampling query groups jointly.
+
+    Both runs must score an identical set of example_ids with identical labels and
+    neg_types; each bootstrap draw uses the same queries for both conditions.
+    """
+    base = {row["example_id"]: row for row in _validated(rows_base)}
+    new = {row["example_id"]: row for row in _validated(rows_new)}
+    if set(base) != set(new):
+        raise ValueError("Paired bootstrap needs both runs on the same example_ids.")
+    for example_id, row in base.items():
+        other = new[example_id]
+        for key in ("query_id", "label", "neg_type"):
+            if row.get(key) != other.get(key):
+                raise ValueError(f"{example_id}: runs disagree on {key}.")
+    if samples < 1:
+        raise ValueError("Bootstrap sample count must be positive.")
+    grouped: dict[str, list[str]] = defaultdict(list)
+    for example_id, row in base.items():
+        if not row.get("query_id"):
+            raise ValueError("Paired bootstrap needs query_id on every row.")
+        grouped[row["query_id"]].append(example_id)
+    query_ids = sorted(grouped)
+
+    def flat(rows_by_id: dict, ids: list[str], threshold: float) -> dict:
+        measured = compute_metrics([rows_by_id[i] for i in ids], threshold)
+        return {
+            "macro_f1": measured["macro_f1"],
+            "positive_recall": measured["positive_recall"],
+            "random_fpr": measured["negative_groups"]["random"]["fpr"],
+            "hard_fpr": measured["negative_groups"]["hard"]["fpr"],
+        }
+
+    all_ids = [i for q in query_ids for i in grouped[q]]
+    point_base = flat(base, all_ids, threshold_base)
+    point_new = flat(new, all_ids, threshold_new)
+    rng = random.Random(seed)
+    diffs: dict[str, list[float]] = defaultdict(list)
+    for _ in range(samples):
+        ids = [i for q in rng.choices(query_ids, k=len(query_ids)) for i in grouped[q]]
+        b, n = flat(base, ids, threshold_base), flat(new, ids, threshold_new)
+        for name in b:
+            if b[name] is not None and n[name] is not None:
+                diffs[name].append(n[name] - b[name])
+    return {
+        "unit": "query_id",
+        "n_queries": len(query_ids),
+        "n_resamples": samples,
+        "seed": seed,
+        "confidence_level": 0.95,
+        "difference": "new - base",
+        "metrics": {
+            name: {
+                "base": point_base[name],
+                "new": point_new[name],
+                "diff": (
+                    point_new[name] - point_base[name]
+                    if point_new[name] is not None and point_base[name] is not None else None
+                ),
+                "lower": _percentile(values, 0.025) if values else None,
+                "upper": _percentile(values, 0.975) if values else None,
+                "excludes_zero": bool(values) and (
+                    _percentile(values, 0.025) > 0 or _percentile(values, 0.975) < 0
+                ),
+            }
+            for name, values in sorted(diffs.items())
+        },
+    }

@@ -77,3 +77,48 @@ class MetricsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def _paired_rows(scores, labels, neg_types, queries):
+    return [
+        {"example_id": f"e{i}", "query_id": q, "label": l, "neg_type": n, "score": s}
+        for i, (s, l, n, q) in enumerate(zip(scores, labels, neg_types, queries))
+    ]
+
+
+def test_paired_bootstrap_diff_identical_runs_is_zero():
+    from src.metrics import paired_bootstrap_diff
+
+    labels = ["Yes", "No", "No"] * 4
+    negs = ["", "random", "hard"] * 4
+    queries = [f"q{i // 3}" for i in range(12)]
+    scores = [0.9, 0.2, 0.6, 0.8, 0.1, 0.4, 0.3, 0.2, 0.7, 0.95, 0.05, 0.3]
+    rows = _paired_rows(scores, labels, negs, queries)
+    out = paired_bootstrap_diff(rows, rows, 0.5, 0.5, samples=200)
+    f1 = out["metrics"]["macro_f1"]
+    assert f1["diff"] == 0 and f1["lower"] == 0 and f1["upper"] == 0
+    assert not f1["excludes_zero"]
+
+
+def test_paired_bootstrap_diff_detects_consistent_gain():
+    from src.metrics import paired_bootstrap_diff
+
+    n = 40
+    labels = ["Yes", "No", "No"] * n
+    negs = ["", "random", "hard"] * n
+    queries = [f"q{i // 3}" for i in range(3 * n)]
+    base = _paired_rows([0.4, 0.2, 0.6] * n, labels, negs, queries)  # misses all, accepts hard
+    new = _paired_rows([0.9, 0.1, 0.2] * n, labels, negs, queries)   # perfect
+    out = paired_bootstrap_diff(base, new, 0.5, 0.5, samples=200)
+    assert out["metrics"]["macro_f1"]["lower"] > 0
+    assert out["metrics"]["hard_fpr"]["diff"] == -1.0
+
+
+def test_paired_bootstrap_diff_rejects_mismatched_examples():
+    import pytest
+    from src.metrics import paired_bootstrap_diff
+
+    a = _paired_rows([0.9, 0.1], ["Yes", "No"], ["", "hard"], ["q0", "q0"])
+    b = _paired_rows([0.9, 0.1], ["Yes", "Yes"], ["", "hard"], ["q0", "q0"])
+    with pytest.raises(ValueError):
+        paired_bootstrap_diff(a, b, 0.5, 0.5)

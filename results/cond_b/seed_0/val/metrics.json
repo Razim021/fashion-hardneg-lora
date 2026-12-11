@@ -1,0 +1,159 @@
+{
+  "condition": "B",
+  "split": "val",
+  "n_examples": 138,
+  "n_queries": 46,
+  "label_counts": {
+    "Yes": 46,
+    "No": 92
+  },
+  "score_mode": "raw",
+  "smoke_test": false,
+  "allow_unverified": false,
+  "unverified_negative_examples": 0,
+  "manifest_file": "/work/zs220/fashion-hardneg-lora/outputs/fashioniq-all-eligible-2026-12-10.vNXc81/inputs/val.jsonl",
+  "manifest_sha256": "d4e6b9b1765308b94bb62f22fce91685a7d17be7712b5237c2476194e61dea11",
+  "source_sha256": "a0c2acca621b8fb2dfd4ffabefaafecd01738fe57940f982738d7d6af76e3697",
+  "scores_file": null,
+  "scoring_identity": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "processor_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "processor_use_fast": true,
+    "max_pixels_per_image": 200704,
+    "max_text_tokens": 128,
+    "prompt_sha256": "9f0cda4cf815174ecf593d795486fbeae87016d9b30294521fe0e905f249b9e3",
+    "score_mode": "raw",
+    "runtime_dtype": "bfloat16",
+    "load_in_4bit": false,
+    "attention_implementation": "sdpa",
+    "condition": "B",
+    "adapter_sha256": "d6afbfdb8c46253044501683fb3afd8897a994e726b1a558cb3d4abf92f109f6"
+  },
+  "versions": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "transformers": "4.57.6",
+    "peft": "0.18.1",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "Pillow": "12.3.0",
+    "PyYAML": "6.0.3"
+  },
+  "split_image_pools": {
+    "train": {
+      "path": "/work/zs220/fashion-hardneg-lora/outputs/fashioniq-all-eligible-2026-12-10.vNXc81/source/splits/train_images.txt",
+      "sha256": "6091d94e30f6294bb6a158f978bbf7c3b59cbb377824e1e17c3cafc163d9fcea",
+      "images": 20642
+    },
+    "val": {
+      "path": "/work/zs220/fashion-hardneg-lora/outputs/fashioniq-all-eligible-2026-12-10.vNXc81/source/splits/val_images.txt",
+      "sha256": "5d36f2fd2f822c45204e6870cf3c603ad13aa933378ee3a893831ce2a7bc3ce0",
+      "images": 5161
+    },
+    "test": {
+      "path": "/work/zs220/fashion-hardneg-lora/outputs/fashioniq-all-eligible-2026-12-10.vNXc81/source/splits/test_images.txt",
+      "sha256": "d6266b4b182cd3914805cf46b69b86c7a2180377dc3bef2585019bde7297a00c",
+      "images": 8601
+    }
+  },
+  "scoring_source": "model",
+  "device": "cuda:0",
+  "processor_class": "Qwen2_5_VLProcessor",
+  "image_processor_class": "Qwen2VLImageProcessorFast",
+  "gpu": "NVIDIA H200",
+  "peak_allocated_gib": 7.129936218261719,
+  "resolved_model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "scoring_seconds": 11.98811875300089,
+  "completed": true,
+  "threshold": 0.9509194493293762,
+  "macro_f1": 0.8999032882011606,
+  "accuracy": 0.9130434782608695,
+  "positive_recall": 0.8260869565217391,
+  "confusion_matrix": {
+    "tp": 38,
+    "tn": 88,
+    "fp": 4,
+    "fn": 8
+  },
+  "negative_groups": {
+    "hard": {
+      "n": 46,
+      "false_positives": 3,
+      "fpr": 0.06521739130434782
+    },
+    "random": {
+      "n": 46,
+      "false_positives": 1,
+      "fpr": 0.021739130434782608
+    }
+  },
+  "contradiction_types": {
+    "color": {
+      "n": 56,
+      "false_positives": 1,
+      "fpr": 0.017857142857142856
+    },
+    "graphic/text": {
+      "n": 11,
+      "false_positives": 0,
+      "fpr": 0.0
+    },
+    "other": {
+      "n": 1,
+      "false_positives": 0,
+      "fpr": 0.0
+    },
+    "pattern": {
+      "n": 9,
+      "false_positives": 2,
+      "fpr": 0.2222222222222222
+    },
+    "shape/fit": {
+      "n": 2,
+      "false_positives": 0,
+      "fpr": 0.0
+    },
+    "sleeve/length": {
+      "n": 13,
+      "false_positives": 1,
+      "fpr": 0.07692307692307693
+    }
+  },
+  "threshold_source": "val_fitted",
+  "bootstrap": {
+    "unit": "query_id",
+    "n_queries": 46,
+    "n_resamples": 1000,
+    "seed": 0,
+    "confidence_level": 0.95,
+    "threshold_refitted": false,
+    "intervals": {
+      "accuracy": {
+        "lower": 0.8695652173913043,
+        "upper": 0.9565217391304348,
+        "valid_resamples": 1000
+      },
+      "hard_fpr": {
+        "lower": 0.0,
+        "upper": 0.15217391304347827,
+        "valid_resamples": 1000
+      },
+      "macro_f1": {
+        "lower": 0.8459288930322568,
+        "upper": 0.9499516441005802,
+        "valid_resamples": 1000
+      },
+      "positive_recall": {
+        "lower": 0.7168478260869565,
+        "upper": 0.9347826086956522,
+        "valid_resamples": 1000
+      },
+      "random_fpr": {
+        "lower": 0.0,
+        "upper": 0.06521739130434782,
+        "valid_resamples": 1000
+      }
+    }
+  }
+}

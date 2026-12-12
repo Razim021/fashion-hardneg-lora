@@ -1,0 +1,59 @@
+example_id,query_id,neg_type,candidate_image,label,reviewer,notes
+shirt.train.02693.random,shirt.train.02693,random,B008G04ZUC,KEEP,zhiyuan,color. Red and white instead of orange and brown.
+shirt.train.02693.hard,shirt.train.02693,hard,B004SGCCQW,KEEP,zhiyuan,"color. Orange with broad white panels and pale trim, without the requested brown stripe."
+shirt.train.02814.random,shirt.train.02814,random,B001MP4L70,KEEP,zhiyuan,graphic/text. Large chest graphic contradicts a plain shirt.
+shirt.train.02814.hard,shirt.train.02814,hard,B008EXNJWQ,KEEP,zhiyuan,color. Bright blue instead of brown.
+shirt.train.02922.random,shirt.train.02922,random,B00864NP0Y,KEEP,zhiyuan,color. Pale pink instead of a darker shirt.
+shirt.train.02922.hard,shirt.train.02922,hard,B008701VBC,DROP-ambiguous,zhiyuan,"The dark shirt has a different graphic. The skull is recognizable, but the request also describes the graphic as unidentifiable."
+shirt.train.02937.random,shirt.train.02937,random,B000MS9KPG,KEEP,zhiyuan,graphic/text. Motorcycle print without DADD text.
+shirt.train.02937.hard,shirt.train.02937,hard,B008MODI3M,KEEP,zhiyuan,color. The DADD design is on a white shirt rather than gray.
+shirt.train.03055.random,shirt.train.03055,random,B001DMCMQY,KEEP,zhiyuan,pattern. Solid charcoal without tie-dye.
+shirt.train.03055.hard,shirt.train.03055,hard,B005HRZCHC,KEEP,zhiyuan,pattern. Solid red without tie-dye.
+shirt.train.03319.random,shirt.train.03319,random,B00BF9FLOU,KEEP,zhiyuan,sleeve/length. Sleeveless jersey versus the long-sleeve reference described as the same.
+shirt.train.03319.hard,shirt.train.03319,hard,B005P8BAAG,KEEP,zhiyuan,shape/fit. Different cut and sleeves without the reference shirt’s upper-arm pocket panels.
+shirt.train.03418.random,shirt.train.03418,random,B002YPBBPM,KEEP,zhiyuan,color. Multicolor printed shirt rather than black.
+shirt.train.03418.hard,shirt.train.03418,hard,B004QMA3RI,KEEP,zhiyuan,color. Bright orange rather than black.
+shirt.train.03496.random,shirt.train.03496,random,B0098TL9J0,DROP-ambiguous,zhiyuan,"It has longer sleeves, but its dark shade is very close to the reference and the requested lightening is difficult to judge across the photographs."
+shirt.train.03496.hard,shirt.train.03496,hard,B009F8R15A,KEEP,zhiyuan,"color. The folded shirt is black, with no clearly lighter color than the reference."
+shirt.train.03545.random,shirt.train.03545,random,B00CBW9NX0,KEEP,zhiyuan,color. Blue-gray shirt without a green body.
+shirt.train.03545.hard,shirt.train.03545,hard,B002RX7QP0,KEEP,zhiyuan,color. White body with green lettering rather than a green shirt.
+shirt.train.03547.random,shirt.train.03547,random,B008F0OXF0,KEEP,zhiyuan,color. Green shirt with one accent color has a narrower palette than the reference.
+shirt.train.03547.hard,shirt.train.03547,hard,B0012M279M,DROP-ambiguous,zhiyuan,Both shirts use a rainbow prism and a dark multicolor base. The relative degree of contrast and colorfulness is subjective.
+shirt.train.03610.random,shirt.train.03610,random,B0015IJ5MU,KEEP,zhiyuan,color. Multicolor tie-dye with no white base.
+shirt.train.03610.hard,shirt.train.03610,hard,B00BRYQJ08,KEEP,zhiyuan,color. Patriotic graphic on a heather-gray shirt rather than white.
+shirt.train.03708.random,shirt.train.03708,random,B00840XGBI,KEEP,zhiyuan,graphic/text. No red writing on the front.
+shirt.train.03708.hard,shirt.train.03708,hard,B00CGDSO1G,KEEP,zhiyuan,graphic/text. Boston Strong lettering is white rather than red.
+shirt.train.03740.random,shirt.train.03740,random,B00777OBYK,KEEP,zhiyuan,color. Pink shirt rather than white.
+shirt.train.03740.hard,shirt.train.03740,hard,B007VXRJ3A,KEEP,zhiyuan,color. Dark gray shirt rather than white.
+shirt.train.03914.random,shirt.train.03914,random,B000FK7ZGM,KEEP,zhiyuan,sleeve/length. Short-sleeve polo rather than a tank top.
+shirt.train.03914.hard,shirt.train.03914,hard,B00802Y1G4,DROP-ambiguous,zhiyuan,"White tank has dark lettering and burgundy edging. It partially matches the red, white, and black description, but has no broad red panel."
+shirt.train.03925.random,shirt.train.03925,random,B007X62P20,KEEP,zhiyuan,sleeve/length. Long work-shirt sleeves rather than shorter sleeves.
+shirt.train.03925.hard,shirt.train.03925,hard,B00B2HVA3G,KEEP,zhiyuan,color. Black polo rather than a gray one.
+shirt.train.04073.random,shirt.train.04073,random,B004VF5FFK,KEEP,zhiyuan,color. White and black rather than monochromatic blue.
+shirt.train.04073.hard,shirt.train.04073,hard,B0039SLY96,KEEP,zhiyuan,color. Yellow-green rather than blue.
+shirt.train.04168.random,shirt.train.04168,random,B0072ZDRSS,KEEP,zhiyuan,color. Charcoal gray body rather than black.
+shirt.train.04168.hard,shirt.train.04168,hard,B0083SDCOC,KEEP,zhiyuan,color. Bright blue body rather than black.
+shirt.train.04200.random,shirt.train.04200,random,B00404NH66,KEEP,zhiyuan,sleeve/length. Short sleeves instead of longer sleeves.
+shirt.train.04200.hard,shirt.train.04200,hard,B009F7KYAK,KEEP,zhiyuan,sleeve/length. Short sleeves instead of longer sleeves.
+shirt.train.04219.random,shirt.train.04219,random,B00414OHPU,KEEP,zhiyuan,pattern. All-over leopard print without white sleeve stripes.
+shirt.train.04219.hard,shirt.train.04219,hard,B004P4CTOC,KEEP,zhiyuan,pattern. Black graphic tee lacks the requested white sleeve stripes.
+shirt.train.04254.random,shirt.train.04254,random,B001BY7FXY,KEEP,zhiyuan,shape/fit. Graphic tee rather than a button-front shirt.
+shirt.train.04254.hard,shirt.train.04254,hard,B00D2VC7VY,KEEP,zhiyuan,color. Olive instead of pink or purple.
+shirt.train.04588.random,shirt.train.04588,random,B006G7RNXI,KEEP,zhiyuan,graphic/text. Wheatley text in place of the Bill Murray portrait.
+shirt.train.04588.hard,shirt.train.04588,hard,B00BHBABPU,DROP-ambiguous,zhiyuan,"It has the same Bill Murray graphic in green. The request says the same, and relaxed fit is difficult to confirm from the flat photo."
+shirt.train.04607.random,shirt.train.04607,random,B000VX4YJY,KEEP,zhiyuan,pattern. Solid burgundy with a chest logo and no red stripes.
+shirt.train.04607.hard,shirt.train.04607,hard,B001O84MJC,KEEP,zhiyuan,color. Vertical panels are blue instead of red.
+shirt.train.04744.random,shirt.train.04744,random,B00B5D1NC0,KEEP,zhiyuan,graphic/text. Color-block tank has no one-line saying.
+shirt.train.04744.hard,shirt.train.04744,hard,B002E2SWSO,KEEP,zhiyuan,"color. One-line saying is present, but the shirt is green rather than blue."
+shirt.train.04813.random,shirt.train.04813,random,B000T4B5R4,KEEP,zhiyuan,color. Solid black rather than brown.
+shirt.train.04813.hard,shirt.train.04813,hard,B0059RA0FE,KEEP,zhiyuan,"color. Blue rather than brown, with no beige lettering."
+shirt.train.04817.random,shirt.train.04817,random,B0012635Y4,KEEP,zhiyuan,color. White-only print lacks red and blue.
+shirt.train.04817.hard,shirt.train.04817,hard,B004XG3VD0,DROP-ambiguous,zhiyuan,Smaller red graphic on black includes a pale gray-blue wrench. It is unclear whether that counts as the requested blue design.
+shirt.train.04911.random,shirt.train.04911,random,B007ACXWLA,KEEP,zhiyuan,pattern. Small checks with no animal-like print.
+shirt.train.04911.hard,shirt.train.04911,hard,B000H6FWW8,KEEP,zhiyuan,pattern. Regular plaid with no animal-like print.
+shirt.train.04971.random,shirt.train.04971,random,B00A26CXI4,KEEP,zhiyuan,graphic/text. Coca-Cola graphic contradicts a plain shirt.
+shirt.train.04971.hard,shirt.train.04971,hard,B0085OX8LQ,KEEP,zhiyuan,pattern. Visible plaid rather than plain.
+shirt.train.05041.random,shirt.train.05041,random,B0015KG2NI,KEEP,zhiyuan,color. White shirt rather than a darker color.
+shirt.train.05041.hard,shirt.train.05041,hard,B008VIB7EG,DROP-ambiguous,zhiyuan,"The print is larger and mostly black, but the shirt base is light gray. Whether the whole shirt is darker than the red reference is unclear."
+shirt.train.05125.random,shirt.train.05125,random,B004X757OK,KEEP,zhiyuan,graphic/text. Gray shirt has a large beer-pong graphic rather than a solid front.
+shirt.train.05125.hard,shirt.train.05125,hard,B005GQCJC0,KEEP,zhiyuan,color. Solid black rather than solid gray.
